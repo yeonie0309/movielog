@@ -1,0 +1,2 @@
+Warning: Building for device with codesigning disabled. You will have to manually codesign before deploying to device.
+Application not configured for iOS

@@ -1,0 +1,13 @@
+Captured actual release screen: 04-release-home
+Captured actual release screen: 05-release-movies
+Captured actual release screen: 06-release-search
+Captured actual release screen: 07-release-detail-before
+Captured actual release screen: 08-release-favorite-added
+Captured actual release screen: 09-release-my-page
+Captured actual release screen: 10-release-my-favorites
+Captured actual release screen: 11-release-favorite-removed
+Captured actual release screen: 12-release-favorites-empty
+Captured actual release screen: 13-release-about
+Captured actual release screen: 14-release-logged-out
+Captured actual release screen: 15-release-protected-blocked
+Installed production release UI flow passed.

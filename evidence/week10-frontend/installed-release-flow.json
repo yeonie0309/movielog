@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "device": "emulator-5556",
+  "android": "17 / API 37.1",
+  "entrypoint": "lib/main.dart",
+  "buildMode": "release",
+  "backend": "actual workbook v8 / actual TMDB",
+  "automation": "Android UI Automator; no fake catalog or auth injected",
+  "actions": [
+    {
+      "check": "authenticated home / live TMDB popular",
+      "result": "success",
+      "screenshot": "04-release-home.png",
+      "videoSeconds": 2.38
+    },
+    {
+      "check": "movie list",
+      "result": "success",
+      "screenshot": "05-release-movies.png",
+      "videoSeconds": 8.09
+    },
+    {
+      "check": "live TMDB search Batman",
+      "result": "success",
+      "screenshot": "06-release-search.png",
+      "videoSeconds": 20.98
+    },
+    {
+      "check": "movie detail",
+      "result": "success",
+      "screenshot": "07-release-detail-before.png",
+      "videoSeconds": 25.84
+    },
+    {
+      "check": "favorite created",
+      "result": "success",
+      "screenshot": "08-release-favorite-added.png",
+      "videoSeconds": 31.37
+    },
+    {
+      "check": "My Page",
+      "result": "success",
+      "screenshot": "09-release-my-page.png",
+      "videoSeconds": 41.29
+    },
+    {
+      "check": "favorite visible in My favorites",
+      "result": "success",
+      "screenshot": "10-release-my-favorites.png",
+      "videoSeconds": 48.48
+    },
+    {
+      "check": "favorite removed",
+      "result": "success",
+      "screenshot": "11-release-favorite-removed.png",
+      "videoSeconds": 58.57
+    },
+    {
+      "check": "My favorites refreshed empty",
+      "result": "success",
+      "screenshot": "12-release-favorites-empty.png",
+      "videoSeconds": 63.95
+    },
+    {
+      "check": "installed version and TMDB attribution",
+      "result": "success",
+      "screenshot": "13-release-about.png",
+      "videoSeconds": 72.95
+    },
+    {
+      "check": "logout returns to login",
+      "result": "success",
+      "screenshot": "14-release-logged-out.png",
+      "videoSeconds": 82.11
+    },
+    {
+      "check": "back/reopen does not reveal protected page",
+      "result": "success",
+      "screenshot": "15-release-protected-blocked.png",
+      "videoSeconds": 87.59
+    }
+  ]
+}

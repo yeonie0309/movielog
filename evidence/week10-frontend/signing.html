@@ -1,0 +1,30 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>MovieLog Week10 APK 빌드·서명·설치</title><style>body{margin:0;background:#faf9f5;color:#1c1b1f;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1120px;padding:30px;margin:20px auto;background:white;border-radius:20px}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 8px}p{color:#625a6c;margin:8px 0 20px}section{margin-bottom:18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f0f8;border-left:4px solid #6750a4;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}nav a{margin-right:20px;color:#6750a4}</style><main><nav><a href="checks.html">분석·테스트</a><a href="signing.html">빌드·서명</a><a href="configuration.html">설정·보안</a><a href="smoke.html">실제 앱 검증</a></nav><h1>MovieLog · APK 빌드·서명·설치</h1><p>저장된 실제 CLI 출력과 설치본 검증 기록을 표시하는 뷰어입니다. 터미널 화면이 아니며, 민감한 값은 포함하지 않았습니다.</p><section><h2>flutter build apk --release — 실제 빌드 출력</h2><pre>Font asset &quot;CupertinoIcons.ttf&quot; was tree-shaken, reducing it from 257628 to 848 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset &quot;MaterialIcons-Regular.otf&quot; was tree-shaken, reducing it from 1645184 to 5672 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Running Gradle task &#x27;assembleRelease&#x27;...                           42.2s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (57.8MB)</pre></section><section><h2>APK 앱 정보</h2><pre>package: name=&#x27;com.lea.movielog&#x27; versionCode=&#x27;1&#x27; versionName=&#x27;1.0.0&#x27; platformBuildVersionName=&#x27;16&#x27; platformBuildVersionCode=&#x27;36&#x27; compileSdkVersion=&#x27;36&#x27; compileSdkVersionCodename=&#x27;16&#x27;
+minSdkVersion:&#x27;24&#x27;
+targetSdkVersion:&#x27;36&#x27;
+uses-permission: name=&#x27;android.permission.INTERNET&#x27;
+uses-permission: name=&#x27;com.lea.movielog.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION&#x27;
+application-label:&#x27;MovieLog&#x27;</pre></section><section><h2>apksigner verify --verbose --print-certs</h2><pre>Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=MovieLog Upload, O=MovieLog, C=KR
+Signer #1 certificate SHA-256 digest: 4700ee1bf11e6068bfbd477a8abf3df6f76b7d30075590a3c59b4cbe6950a9d8</pre></section><section><h2>로컬 upload 인증서 비교</h2><pre>{
+  &quot;apkVerified&quot;: true,
+  &quot;uploadCertificateSha256Matches&quot;: true,
+  &quot;certificateSha256&quot;: &quot;4700ee1bf11e6068bfbd477a8abf3df6f76b7d30075590a3c59b4cbe6950a9d8&quot;,
+  &quot;privateKeyTracked&quot;: false
+}
+</pre></section><section><h2>설치본 시스템 정보 (DEBUGGABLE 없음)</h2><pre>    versionCode=1 minSdk=24 targetSdk=36
+    versionName=1.0.0
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+      android.permission.INTERNET: granted=true
+        android.permission.ACCESS_LOCAL_NETWORK: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+</pre></section></main></html>

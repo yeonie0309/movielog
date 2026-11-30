@@ -1,0 +1,13 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>MovieLog Week10 분석·전체 테스트</title><style>body{margin:0;background:#faf9f5;color:#1c1b1f;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1120px;padding:30px;margin:20px auto;background:white;border-radius:20px}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 8px}p{color:#625a6c;margin:8px 0 20px}section{margin-bottom:18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f0f8;border-left:4px solid #6750a4;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}nav a{margin-right:20px;color:#6750a4}</style><main><nav><a href="checks.html">분석·테스트</a><a href="signing.html">빌드·서명</a><a href="configuration.html">설정·보안</a><a href="smoke.html">실제 앱 검증</a></nav><h1>MovieLog · 분석·전체 테스트</h1><p>저장된 실제 CLI 출력과 설치본 검증 기록을 표시하는 뷰어입니다. 터미널 화면이 아니며, 민감한 값은 포함하지 않았습니다.</p><section><h2>flutter analyze --no-fatal-infos</h2><pre>Analyzing movielog...
+
+   info • Don&#x27;t invoke &#x27;print&#x27; in production code. Try using a logging framework • lib/week0/dart_practice.dart:16:5 • avoid_print
+   info • Don&#x27;t invoke &#x27;print&#x27; in production code. Try using a logging framework • lib/week0/dart_practice.dart:21:3 • avoid_print
+
+2 issues found. (ran in 5.1s)
+</pre></section><section><h2>flutter test --reporter expanded — 원문 마지막 부분</h2><pre>00:03 +109: /Users/yeonie/UMC11/movielog/test/week4_async_movie_list_test.dart: 선택한 장르를 저장하고 다시 생성할 때 복원한다
+00:03 +110: /Users/yeonie/UMC11/movielog/test/week4_async_movie_list_test.dart: 선택한 장르를 저장하고 다시 생성할 때 복원한다
+영화 목록 Mock 요청 종료
+00:03 +111: /Users/yeonie/UMC11/movielog/test/week6_frontend_test.dart: 서버 중복은 Form 자체를 invalid로 만들고 수정하면 해제
+00:03 +112: /Users/yeonie/UMC11/movielog/test/week6_frontend_test.dart: 공용 버튼 너비 3종·로딩 라벨 숨김·disabled 연타 차단
+00:04 +113: /Users/yeonie/UMC11/movielog/test/week6_frontend_test.dart: 마이페이지 자식 평점 화면·뒤로가기·하단 탭 없음·null 후기 숨김
+00:04 +114: All tests passed!</pre></section></main></html>

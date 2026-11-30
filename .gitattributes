@@ -2,3 +2,4 @@
 evidence/week9-frontend/*.txt -whitespace
 evidence/week9-frontend/interrupted-attempts/*.txt -whitespace
 evidence/week9-backend/*.txt -whitespace
+evidence/week10-frontend/*.txt -whitespace

@@ -1,0 +1,49 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>MovieLog Week10 앱 설정·민감정보</title><style>body{margin:0;background:#faf9f5;color:#1c1b1f;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1120px;padding:30px;margin:20px auto;background:white;border-radius:20px}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 8px}p{color:#625a6c;margin:8px 0 20px}section{margin-bottom:18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f0f8;border-left:4px solid #6750a4;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}nav a{margin-right:20px;color:#6750a4}</style><main><nav><a href="checks.html">분석·테스트</a><a href="signing.html">빌드·서명</a><a href="configuration.html">설정·보안</a><a href="smoke.html">실제 앱 검증</a></nav><h1>MovieLog · 앱 설정·민감정보</h1><p>저장된 실제 CLI 출력과 설치본 검증 기록을 표시하는 뷰어입니다. 터미널 화면이 아니며, 민감한 값은 포함하지 않았습니다.</p><section><h2>실제 설정 요약 — 토큰 원문 비공개</h2><pre>pubspec.yaml
+version: 1.0.0+1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  background_color_ios: &quot;#FAF9F5&quot;
+
+flutter_native_splash:
+  color: &quot;#FAF9F5&quot;
+  image: assets/icon/app_icon.png
+  android: true
+  ios: true
+  web: false
+  android_12:
+    color: &quot;#FAF9F5&quot;
+
+AndroidManifest.xml
+&lt;uses-permission android:name=&quot;android.permission.INTERNET&quot; /&gt;
+android:label=&quot;MovieLog&quot;
+
+Android namespace/applicationId: com.lea.movielog
+iOS display name: MovieLog; Bundle ID: com.lea.movielog
+
+.env (실제 값 비공개)
+TMDB_ACCESS_TOKEN=[REDACTED]
+.gitignore: .env, *.jks, *.keystore
+android/.gitignore: key.properties
+.env와 서명 파일: Git 추적·이력 없음
+</pre></section><section><h2>Git·산출물 점검</h2><pre>{
+  &quot;envPresent&quot;: true,
+  &quot;tmdbTokenPresentValueHidden&quot;: true,
+  &quot;envAndSigningIgnored&quot;: true,
+  &quot;envAndSigningTrackedOrInHistory&quot;: false,
+  &quot;privateKeyOutsideRepository&quot;: true,
+  &quot;privateValuesFoundInReviewedText&quot;: false,
+  &quot;textFilesReviewed&quot;: 55,
+  &quot;apkContainsRequiredEnvAsset&quot;: true,
+  &quot;bundledTokenIsNotASecretVault&quot;: true,
+  &quot;apkIsLocalOnlyNotForGitOrPublicDistribution&quot;: true,
+  &quot;apkSha256&quot;: &quot;8282a39cf36502dc15ca3793caf771e787a234882811467ee59747a97eae2eb6&quot;
+}
+</pre></section></main></html>

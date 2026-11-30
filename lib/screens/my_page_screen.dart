@@ -17,10 +17,22 @@ class MyPageScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              '마이페이지',
-              style: Theme.of(context).textTheme.headlineMedium
-                  ?.copyWith(fontWeight: FontWeight.w800),
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    '마이페이지',
+                    style: Theme.of(context).textTheme.headlineMedium
+                        ?.copyWith(fontWeight: FontWeight.w800),
+                  ),
+                ),
+                IconButton(
+                  key: const Key('open-about'),
+                  tooltip: '앱 정보',
+                  onPressed: () => context.push('/my/about'),
+                  icon: const Icon(Icons.info_outline),
+                ),
+              ],
             ),
             const SizedBox(height: 28),
             const ProfileHeader(),

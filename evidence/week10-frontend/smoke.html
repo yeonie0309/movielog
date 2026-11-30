@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>MovieLog Week10 릴리스 앱 검증</title><style>body{margin:0;background:#faf9f5;color:#1c1b1f;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1120px;padding:30px;margin:20px auto;background:white;border-radius:20px}h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:0 0 8px}p{color:#625a6c;margin:8px 0 20px}section{margin-bottom:18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f0f8;border-left:4px solid #6750a4;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0}nav a{margin-right:20px;color:#6750a4}</style><main><nav><a href="checks.html">분석·테스트</a><a href="signing.html">빌드·서명</a><a href="configuration.html">설정·보안</a><a href="smoke.html">실제 앱 검증</a></nav><h1>MovieLog · 릴리스 앱 검증</h1><p>저장된 실제 CLI 출력과 설치본 검증 기록을 표시하는 뷰어입니다. 터미널 화면이 아니며, 민감한 값은 포함하지 않았습니다.</p><section><h2>실제 설치본 UI 결과</h2><pre>{
+  &quot;passed&quot;: true,
+  &quot;device&quot;: &quot;emulator-5556&quot;,
+  &quot;android&quot;: &quot;17 / API 37.1&quot;,
+  &quot;entrypoint&quot;: &quot;lib/main.dart&quot;,
+  &quot;buildMode&quot;: &quot;release&quot;,
+  &quot;backend&quot;: &quot;actual workbook v8 / actual TMDB&quot;,
+  &quot;automation&quot;: &quot;Android UI Automator; no fake catalog or auth injected&quot;
+}</pre></section><section><h2>핵심 흐름 — Android UI Automator 실행 기록</h2><pre>authenticated home / live TMDB popular: success
+movie list: success
+live TMDB search Batman: success
+movie detail: success
+favorite created: success
+My Page: success
+favorite visible in My favorites: success
+favorite removed: success
+My favorites refreshed empty: success
+installed version and TMDB attribution: success
+logout returns to login: success
+back/reopen does not reveal protected page: success</pre></section><section><h2>추가 시작 화면 확인</h2><pre>런처 아이콘에서 시작한 실제 APK의 native Splash 프레임을 추출했습니다.
+W8 세션 Splash 구분 촬영만 Android 네트워크 지연 500ms를 사용했으며 즉시 none으로 복원했습니다.
+일반 핵심 흐름 검증은 기본 네트워크에서 수행했습니다.</pre></section></main></html>

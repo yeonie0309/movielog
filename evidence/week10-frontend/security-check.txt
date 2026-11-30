@@ -1,0 +1,13 @@
+{
+  "envPresent": true,
+  "tmdbTokenPresentValueHidden": true,
+  "envAndSigningIgnored": true,
+  "envAndSigningTrackedOrInHistory": false,
+  "privateKeyOutsideRepository": true,
+  "privateValuesFoundInReviewedText": false,
+  "textFilesReviewed": 55,
+  "apkContainsRequiredEnvAsset": true,
+  "bundledTokenIsNotASecretVault": true,
+  "apkIsLocalOnlyNotForGitOrPublicDistribution": true,
+  "apkSha256": "8282a39cf36502dc15ca3793caf771e787a234882811467ee59747a97eae2eb6"
+}
