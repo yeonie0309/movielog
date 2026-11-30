@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=MovieLog Upload, O=MovieLog, C=KR
+Signer #1 certificate SHA-256 digest: 4700ee1bf11e6068bfbd477a8abf3df6f76b7d30075590a3c59b4cbe6950a9d8
+Signer #1 certificate SHA-1 digest: 48c499112eb16a207d6af0accedb6418ef549a49
+Signer #1 certificate MD5 digest: 6fbc4e62f96b71567b92b5a3698737ee
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 86c223cae97c2ae7abfa0f296f28264b867385d91a44f6d3231ac21b38703b47
+Signer #1 public key SHA-1 digest: b97e8c5dab2b2c99280f8355e026d20fc0e6c8a2
+Signer #1 public key MD5 digest: 1acac9552616d08ec14e3484bdbe2497

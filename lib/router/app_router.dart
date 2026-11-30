@@ -36,6 +36,9 @@ import '../screens/login_screen.dart';
 import '../screens/auth_my_page_screen.dart';
 import '../screens/edit_profile_screen.dart';
 import '../data/services/auth_api_service.dart';
+import '../data/services/app_info_service.dart';
+import '../view_models/about_view_model.dart';
+import '../screens/about_screen.dart';
 
 String? authRedirect(AuthStatus status, String location) {
   final public = location == '/login' || location == '/register';
@@ -155,6 +158,14 @@ abstract final class AppRouter {
                       ? const MyPageScreen()
                       : const AuthMyPageScreen(),
                   routes: [
+                    GoRoute(
+                      path: 'about',
+                      parentNavigatorKey: rootNavigatorKey,
+                      builder: (_, _) => ChangeNotifierProvider(
+                        create: (_) => AboutViewModel(AppInfoService())..load(),
+                        child: const AboutScreen(),
+                      ),
+                    ),
                     if (auth != null)
                       GoRoute(
                         path: 'favorites',

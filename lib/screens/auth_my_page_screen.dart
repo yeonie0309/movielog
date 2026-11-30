@@ -78,6 +78,12 @@ class AuthMyPageScreen extends StatelessWidget {
         title: const Text('마이페이지'),
         automaticallyImplyLeading: false,
         actions: [
+          IconButton(
+            key: const Key('open-about'),
+            tooltip: '앱 정보',
+            onPressed: () => context.push('/my/about'),
+            icon: const Icon(Icons.info_outline),
+          ),
           TextButton(
             key: const Key('logout-button'),
             onPressed: auth.storageCleanupInProgress ? null : auth.logout,

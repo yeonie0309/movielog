@@ -1,0 +1,35 @@
+pubspec.yaml
+version: 1.0.0+1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  background_color_ios: "#FAF9F5"
+
+flutter_native_splash:
+  color: "#FAF9F5"
+  image: assets/icon/app_icon.png
+  android: true
+  ios: true
+  web: false
+  android_12:
+    color: "#FAF9F5"
+
+AndroidManifest.xml
+<uses-permission android:name="android.permission.INTERNET" />
+android:label="MovieLog"
+
+Android namespace/applicationId: com.lea.movielog
+iOS display name: MovieLog; Bundle ID: com.lea.movielog
+
+.env (실제 값 비공개)
+TMDB_ACCESS_TOKEN=[REDACTED]
+.gitignore: .env, *.jks, *.keystore
+android/.gitignore: key.properties
+.env와 서명 파일: Git 추적·이력 없음
