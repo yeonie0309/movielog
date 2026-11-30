@@ -5,7 +5,7 @@
   "envAndSigningTrackedOrInHistory": false,
   "privateKeyOutsideRepository": true,
   "privateValuesFoundInReviewedText": false,
-  "textFilesReviewed": 56,
+  "textFilesReviewed": 55,
   "apkContainsRequiredEnvAsset": true,
   "bundledTokenIsNotASecretVault": true,
   "apkIsLocalOnlyNotForGitOrPublicDistribution": true,
