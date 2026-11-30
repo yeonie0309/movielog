@@ -4,6 +4,9 @@
 
 원본: https://app.notion.com/p/makeus-challenge/10-f84b57f4596b837783a4017d869fe23e
 
+최종 PR: https://github.com/yeonie0309/movielog/pull/23
+브랜치: codex/week-10-frontend → codex/week-9-backend.
+
 원본 노션과 UMC 제출은 수정·진행하지 않았다. 아래 순서대로 본문을 보존하며 사진·영상 파일 자체를 첨부한다. 파일명만 적은 것은 첨부가 아니다.
 
 ## 1. 학습 목표 / 스터디 인증
@@ -132,7 +135,7 @@ APK 위치: `build/app/outputs/flutter-apk/app-release.apk` — **개인 로컬 
 ## 7. 제출 양식 — 아래를 복사하고 각 줄 아래에 실제 파일을 첨부
 
 ```text
-PR 링크: PR 생성 후 아래 최종 링크 참고
+PR 링크: https://github.com/yeonie0309/movielog/pull/23 (사진21 첨부 가능)
 앱 아이콘·네이티브 Splash 화면: 사진01·02·02b 첨부. Android17/API37.1.
 앱 정보 화면(버전·TMDB 출처): 사진13 첨부. 1.0.0 (1), 공식 로고·영문 출처.
 analyze·test 결과와 version·앱 이름 설정 화면: 사진17·19 첨부. Flutter114개 통과, 오류·경고0·기존 info2개.

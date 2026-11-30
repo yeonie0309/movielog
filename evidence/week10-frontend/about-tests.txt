@@ -1,6 +1,0 @@
-00:00 +0: loading /Users/yeonie/UMC11/movielog/test/week10_release_test.dart
-00:00 +0: version is read from installed package metadata
-00:00 +1: my page opens About with attribution and returns without bottom tabs
-00:00 +2: version loading failure is explicit and retry reads the real service
-00:00 +3: leaving About during platform request does not notify disposed state
-00:00 +4: All tests passed!

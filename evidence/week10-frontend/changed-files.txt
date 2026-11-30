@@ -44,8 +44,8 @@ evidence/week10-frontend/17-analyze-test.jpg
 evidence/week10-frontend/18-apk-signature-install.jpg
 evidence/week10-frontend/19-configuration-security.jpg
 evidence/week10-frontend/20-release-verification.jpg
+evidence/week10-frontend/21-pr-created.jpg
 evidence/week10-frontend/README.md
-evidence/week10-frontend/about-tests.txt
 evidence/week10-frontend/apk-build-first-attempt.txt
 evidence/week10-frontend/apk-build.txt
 evidence/week10-frontend/apk-metadata.txt

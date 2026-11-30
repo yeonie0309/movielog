@@ -27,6 +27,7 @@
 | 18-apk-signature-install.jpg | 실제 빌드·APK 서명·지문 비교·설치 정보 | 스터디 인증, Required D/E |
 | 19-configuration-security.jpg | 실제 버전·생성 설정·토큰 가림·Git 점검 | 스터디 인증, Required A/B |
 | 20-release-verification.jpg | 실제 설치본 전체 흐름 검사 결과 | Required E, 제출 결과표 |
+| 21-pr-created.jpg | 실제 생성된 PR #23 | 제출 양식 PR 링크 아래 |
 
 ## 영상
 
@@ -49,3 +50,5 @@
 - `smoke-test.md`: 워크북12단계의 성공·미검증 범위.
 
 **APK와 private key는 이 폴더·Git·PR에 넣지 않는다.** APK는 .env 토큰 asset을 포함하는 개인 실습용 파일이다.
+
+최종 PR: https://github.com/yeonie0309/movielog/pull/23
