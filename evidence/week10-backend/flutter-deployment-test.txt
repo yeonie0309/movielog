@@ -1,0 +1,4 @@
+00:00 +0: loading /Users/yeonie/UMC11/movielog/test/week10_deployment_test.dart
+00:00 +0: API 주소는 경로나 자격 증명이 없는 HTTP(S) Origin만 허용한다
+00:00 +1: 배포 서버 토큰은 다른 API 서버와 공개 경로에 전달하지 않는다
+00:00 +2: All tests passed!

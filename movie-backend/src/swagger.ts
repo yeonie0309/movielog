@@ -2,7 +2,7 @@ import { enrichWeek9Swagger } from "./swagger-week9";
 import type { INestApplication } from "@nestjs/common";
 import { DocumentBuilder, SwaggerModule } from "@nestjs/swagger";
 
-export function configureSwagger(app: INestApplication) {
+export function configureSwagger(app: INestApplication, apiPrefix = "") {
   const config = new DocumentBuilder()
     .setTitle("MovieLog 9주차 API")
     .setDescription(
@@ -11,7 +11,7 @@ export function configureSwagger(app: INestApplication) {
     .setVersion("9.0")
     .addBearerAuth()
     .build();
-  const document = SwaggerModule.createDocument(app, config);
+  const document = SwaggerModule.createDocument(app, config, { ignoreGlobalPrefix: true });
   const favorite = {
     favoriteId: 1,
     movieId: 550,
@@ -182,6 +182,11 @@ export function configureSwagger(app: INestApplication) {
     }
   }
   enrichWeek9Swagger(document);
+  if (apiPrefix) {
+    document.paths = Object.fromEntries(
+      Object.entries(document.paths).map(([path, item]) => [`/${apiPrefix}${path}`, item]),
+    );
+  }
   SwaggerModule.setup("swagger-ui", app, document, {
     swaggerOptions: { persistAuthorization: false },
   });

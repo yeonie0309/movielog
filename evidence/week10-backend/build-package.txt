@@ -1,0 +1,119 @@
+
+added 202 packages, and audited 203 packages in 5s
+
+67 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+> movielog-movie-api@0.1.0 test
+> npm run build && node --test test/*.test.cjs
+
+
+> movielog-movie-api@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ 닉네임·이메일의 중복과 사용 가능을 boolean DTO로 반환 (136.309292ms)
+✔ 유효하지 않은 닉네임·이메일은 중복 검사 전에 400 (5.061834ms)
+✔ 평점 DTO는 최신순, 숫자 movieId, null comment, 날짜만 노출 (5.351292ms)
+✔ 존재하는 회원의 빈 목록 200과 없는 회원 404 구분 (3.782666ms)
+✔ 유효하지 않은 memberId와 페이지 인자는 400 (16.978291ms)
+✔ page/size 선택 시 페이지 조회, 인자 생략 시 기존 배열 계약 유지 (1.01925ms)
+✔ 허용 출처와 OPTIONS 응답의 CORS 헤더 (2.12925ms)
+✔ 허용하지 않은 출처와 CORS 미설정 시 허용 헤더 없음 (3.446125ms)
+✔ all five operations reject missing authentication (134.693625ms)
+✔ create, duplicate, own ordered list, status and delete contracts (29.428375ms)
+✔ members can favorite same movie and cannot list or delete each others relation (7.182333ms)
+✔ favorite body and path validation reject invalid or unsafe IDs and memberId injection (16.516125ms)
+✔ movie records commit both rows or rating only with favorite null (5.254ms)
+✔ movie record validates score, comment, boolean and unexpected properties (14.400709ms)
+✔ preexisting favorite or rating does not add partial movie record rows (5.093958ms)
+✔ second write UNIQUE failure propagates and is mapped without SQL or parameter leakage (2.894166ms)
+✔ unexpected second write failure returns generic 500 and propagates rollback (1.095125ms)
+✔ Swagger lists protected operations, required record fields and response examples (1.090625ms)
+✔ deployment: production never loads the legacy/local env file (1.007208ms)
+✔ deployment: missing production credentials fail without echoing their contents (0.31025ms)
+✔ deployment: production cannot disable CORS, TLS or certificate validation (0.12625ms)
+✔ deployment: origins are exact, support both workbook and legacy variable names (0.114084ms)
+✔ deployment: all runtime DB modes keep synchronize false; production verifies CA (0.892875ms)
+✔ deployment: real Nest prefix, browser preflight, auth and Swagger agree (382.415875ms)
+✔ favorite integration 1: 토큰 없는 POST는 401 AUTH401_2, 저장 0건 (206.466917ms)
+✔ favorite integration 2: 인증 POST는 201 COMMON201과 실제 DB 저장 (8.83675ms)
+✔ favorite integration 3: 중복 POST는 409 FAVORITE409_1, DB는 1건 유지 (6.41375ms)
+✔ favorite integration 4: 미등록 영화 GET은 200 isFavorite false (4.873209ms)
+✔ rating integration 1: 토큰 없는 POST는 401 AUTH401_2 (2.219875ms)
+✔ rating integration 2: 인증 POST는 201 COMMON201과 실제 DB 저장 (5.173208ms)
+✔ transaction: 기존 즐겨찾기 충돌은 FAVORITE409_1, 평점 개수 불변 (4.039583ms)
+✔ transaction rollback: 첫 INSERT 이후 두 번째 INSERT 실패 시 평점을 실제 DB에서 롤백한다 (8.3755ms)
+✔ validation: 잘못된 평점은 400, DB 쓰기 없음 (5.859959ms)
+✔ Swagger: 모든 15개 API의 설명·인증 구분·요청 예시·오류 코드를 문서화한다 (1.25075ms)
+✔ Swagger: /swagger-ui와 기존 /docs의 UI·JSON이 인증 없이 제공된다 (4.211125ms)
+✔ favorite unit: 새 영화는 한 번 저장하고 movieId를 반환한다 (1.135208ms)
+✔ favorite unit: 중복이면 FAVORITE409_1, save를 호출하지 않는다 (1.032625ms)
+✔ rating unit: 같은 영화 중복 평점이면 RATING409_1, save를 호출하지 않는다 (0.139625ms)
+✔ rating unit: 다른 회원의 평점을 수정하면 RATING403_1, 원본과 DB를 바꾸지 않는다 (0.124666ms)
+✔ 회원가입 201: bcrypt cost 10/60자 해시와 비밀번호 없는 응답 DTO (240.082125ms)
+✔ 회원가입 검증 400: 잘못된 이메일 (2.604459ms)
+✔ 회원가입 검증 400: 빈 이메일 (1.912ms)
+✔ 회원가입 검증 400: 짧은 닉네임 (1.473875ms)
+✔ 회원가입 검증 400: 긴 닉네임 (1.009375ms)
+✔ 회원가입 검증 400: 공백 닉네임 (0.829542ms)
+✔ 회원가입 검증 400: 숫자 닉네임 (0.721875ms)
+✔ 회원가입 검증 400: 대문자 없는 비밀번호 (0.968958ms)
+✔ 회원가입 검증 400: 소문자 없는 비밀번호 (1.181542ms)
+✔ 회원가입 검증 400: 숫자 없는 비밀번호 (1.459916ms)
+✔ 회원가입 검증 400: 특수문자 없는 비밀번호 (0.862042ms)
+✔ 회원가입 검증 400: 짧은 비밀번호 (1.000334ms)
+✔ 회원가입 검증 400: null 비밀번호 (0.690792ms)
+✔ 회원가입 검증 400: 72바이트 초과 비밀번호 (0.57925ms)
+✔ 회원가입 검증 400: 등록 DTO 외 임의 필드 (0.583333ms)
+✔ 필수 입력 누락 400, 정확히 72바이트 비밀번호는 허용 (57.395833ms)
+✔ 사전 이메일·닉네임 중복은 서로 다른 code와 message (1.706125ms)
+✔ DB UNIQUE 전역 변환: member.email (53.661167ms)
+✔ DB UNIQUE 전역 변환: member.nickname (52.024791ms)
+✔ DB UNIQUE 전역 변환: uk_rating_member_movie (51.493916ms)
+✔ DB UNIQUE 전역 변환: unknown (51.57775ms)
+✔ FK 경쟁 삭제 오류는 404, 예기치 않은 오류는 비밀값 없는 500 (103.141417ms)
+✔ 평점 POST 201 → GET 반영 → PATCH 200 → GET 반영 → DELETE 200/공통 응답 → GET 빈 배열 (5.209625ms)
+✔ 평점 입력 400: 영화 ID 0 (0.678083ms)
+✔ 평점 입력 400: 영화 ID 소수 (0.851083ms)
+✔ 평점 입력 400: 영화 ID 문자열 (1.215792ms)
+✔ 평점 입력 400: 영화 ID 안전 정수 초과 (0.778166ms)
+✔ 평점 입력 400: 별점 0 (0.694291ms)
+✔ 평점 입력 400: 별점 6 (0.783042ms)
+✔ 평점 입력 400: 별점 소수 (0.680959ms)
+✔ 평점 입력 400: 별점 문자열 (0.707542ms)
+✔ 평점 입력 400: 별점 null (0.7285ms)
+✔ 평점 입력 400: 후기 501자 (0.618125ms)
+✔ 평점 입력 400: 후기 숫자 (0.533541ms)
+✔ 평점 입력 400: 임의 작성자 (0.545708ms)
+✔ 평점 필수 score와 PATCH의 필수 score 검증, 후기 500자/생략 허용 (7.451917ms)
+✔ 중복 평점 409/없는 회원 404/다른 회원 평점 PATCH·DELETE 403/없는 평점 404 (6.751ms)
+✔ DB BIGINT 문자열 작성자 ID도 정상 소유자로 인식 (0.5875ms)
+✔ 이전 작성자 경로 제거·평점 ID 검증·쓰기 preflight (5.220042ms)
+✔ 로그인 200: bcrypt 검증, 표준 sub/email/iat/exp, 응답 비밀번호 제외 (51.851875ms)
+✔ 미가입 이메일과 틀린 비밀번호는 완전히 같은 AUTH401_1 응답 (51.577209ms)
+✔ 로그인 DTO는 기존 약한 비밀번호를 허용하지만 빈 값·타입·임의 필드는 거절 (106.3665ms)
+✔ Guard: 토큰 없음/다른 스킴/빈 Bearer는 AUTH401_2 (1.462792ms)
+✔ Guard: payload 한 글자 교체·다른 비밀키·잘못된 JWT는 AUTH401_3 (1.170042ms)
+✔ Guard: 만료된 서명 유효 토큰은 AUTH401_4 (0.658625ms)
+✔ Guard: 안전한 문자열 sub와 email·exp가 없는 토큰은 거절 (3.589917ms)
+✔ 내 정보 DTO는 email/nickname/createdAt만 반환, 회원 없음은 MEMBER404_1 (1.167166ms)
+✔ 내 닉네임 유지·수정·재조회, 타인 닉네임·DB 경쟁 중복은 MEMBER409_1 (2.222ms)
+✔ 내 정보 수정은 닉네임 2~12자만 허용, 작성자 주입과 빈 요청 거절 (2.657458ms)
+✔ 보호된 모든 쓰기는 인증 우선, 이전 memberId 기반 쓰기 경로는 제거 (2.716875ms)
+✔ 소유자는 토큰으로 결정하고 쿼리 memberId 조작을 사용하지 않음 (1.094541ms)
+✔ JWT 설정은 비밀키 누락·짧은 키·잘못된 만료를 시작 전에 거절 (0.355542ms)
+ℹ tests 91
+ℹ suites 0
+ℹ pass 91
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1523.560416
+
+> movielog-movie-api@0.1.0 lint
+> tsc --noEmit -p tsconfig.json
+
+Built dist and locked production dependency manifest; no env files included.

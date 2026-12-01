@@ -1,0 +1,323 @@
+{
+  "apiBaseUrl": "http://13.211.252.113:3000",
+  "checks": [
+    {
+      "label": "회원가입",
+      "method": "POST",
+      "path": "/v8/members",
+      "status": 201,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "회원가입에 성공했습니다.",
+        "result": {
+          "memberId": 1,
+          "email": "deploy-4bec14e2@example.com",
+          "nickname": "배포4bec14e2"
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "회원가입 중복",
+      "method": "POST",
+      "path": "/v8/members",
+      "status": 409,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "MEMBER4091",
+        "message": "이미 사용 중인 이메일입니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "로그인 전 보호 API",
+      "method": "GET",
+      "path": "/v8/members/me",
+      "status": 401,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "AUTH401_2",
+        "message": "로그인이 필요한 요청입니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "로그인",
+      "method": "POST",
+      "path": "/v8/auth/login",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "로그인에 성공했습니다.",
+        "result": {
+          "nickname": "배포4bec14e2",
+          "accessToken": "[REDACTED]"
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "로그인 후 내 정보",
+      "method": "GET",
+      "path": "/v8/members/me",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "회원 정보를 조회했습니다.",
+        "result": {
+          "email": "deploy-4bec14e2@example.com",
+          "nickname": "배포4bec14e2",
+          "createdAt": "2026-12-01T14:32:10.000Z"
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "평점 초기 빈 목록",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": [],
+      "pass": true
+    },
+    {
+      "label": "즐겨찾기 초기 빈 목록",
+      "method": "GET",
+      "path": "/v8/favorites",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "내 즐겨찾기 목록을 조회했습니다.",
+        "result": []
+      },
+      "pass": true
+    },
+    {
+      "label": "평점 등록",
+      "method": "POST",
+      "path": "/v8/ratings",
+      "status": 201,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "평점 등록에 성공했습니다.",
+        "result": {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T14:32:14.000Z",
+          "updatedAt": "2026-12-01T14:32:14.000Z"
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "평점 재조회",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": [
+        {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T14:32:14.000Z",
+          "updatedAt": "2026-12-01T14:32:14.000Z"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "label": "평점 중복",
+      "method": "POST",
+      "path": "/v8/ratings",
+      "status": 409,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "RATING409_1",
+        "message": "이미 이 영화에 평점을 남기셨습니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "즐겨찾기 등록",
+      "method": "POST",
+      "path": "/v8/favorites",
+      "status": 201,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "즐겨찾기를 등록했습니다.",
+        "result": {
+          "favoriteId": 1,
+          "movieId": 550,
+          "createdAt": "2026-12-01T14:32:16.000Z"
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "즐겨찾기 여부",
+      "method": "GET",
+      "path": "/v8/favorites/550",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "즐겨찾기 여부를 조회했습니다.",
+        "result": {
+          "isFavorite": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "즐겨찾기 목록",
+      "method": "GET",
+      "path": "/v8/favorites",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "내 즐겨찾기 목록을 조회했습니다.",
+        "result": [
+          {
+            "favoriteId": 1,
+            "movieId": 550,
+            "createdAt": "2026-12-01T14:32:16.000Z"
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "label": "즐겨찾기 중복",
+      "method": "POST",
+      "path": "/v8/favorites",
+      "status": 409,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "FAVORITE409_1",
+        "message": "이미 이 영화를 즐겨찾기하셨습니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "영화 기록 트랜잭션 성공",
+      "method": "POST",
+      "path": "/v8/movie-records",
+      "status": 201,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "영화 기록을 저장했습니다.",
+        "result": {
+          "rating": {
+            "ratingId": 2,
+            "movieId": 1999999001,
+            "score": 5,
+            "comment": "transaction success",
+            "createdAt": "2026-12-01T14:32:18.000Z",
+            "updatedAt": "2026-12-01T14:32:18.000Z"
+          },
+          "favorite": {
+            "favoriteId": 2,
+            "movieId": 1999999001,
+            "createdAt": "2026-12-01T14:32:18.000Z"
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "영화 기록 사전 중복 실패",
+      "method": "POST",
+      "path": "/v8/movie-records",
+      "status": 409,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "RATING409_1",
+        "message": "이미 이 영화에 평점을 남기셨습니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "실패 후 평점 수 유지",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": [
+        {
+          "ratingId": 2,
+          "movieId": 1999999001,
+          "score": 5,
+          "comment": "transaction success",
+          "createdAt": "2026-12-01T14:32:18.000Z",
+          "updatedAt": "2026-12-01T14:32:18.000Z"
+        },
+        {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T14:32:14.000Z",
+          "updatedAt": "2026-12-01T14:32:14.000Z"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "label": "실패 후 즐겨찾기 수 유지",
+      "method": "GET",
+      "path": "/v8/favorites",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "내 즐겨찾기 목록을 조회했습니다.",
+        "result": [
+          {
+            "favoriteId": 2,
+            "movieId": 1999999001,
+            "createdAt": "2026-12-01T14:32:18.000Z"
+          },
+          {
+            "favoriteId": 1,
+            "movieId": 550,
+            "createdAt": "2026-12-01T14:32:16.000Z"
+          }
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

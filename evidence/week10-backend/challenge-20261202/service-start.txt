@@ -1,0 +1,4 @@
+Explicit movie_db schema initialized; tables: 3 ; application user has CRUD only.
+v24.15.0
+enabled
+active

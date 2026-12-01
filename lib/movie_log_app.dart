@@ -80,7 +80,11 @@ class _MovieLogAppState extends State<MovieLogApp> {
         ? widget.authViewModel ??
               AuthViewModel(
                 AuthApiService(_publicClient, _authClient, version: 'v8'),
-                widget.tokenStorage ?? SecureTokenStorage(),
+                widget.tokenStorage ??
+                    (movieLogApiOrigin().origin ==
+                            'https://workbook.devnoco.com'
+                        ? SecureTokenStorage()
+                        : SecureTokenStorage.forApiOrigin(movieLogApiOrigin())),
               )
         : null;
     if (_auth != null) {
@@ -90,6 +94,7 @@ class _MovieLogAppState extends State<MovieLogApp> {
           _auth.storage,
           sessionVersion: () => _auth.sessionVersion,
           onExpired: _auth.expireSession,
+          trustedOrigin: movieLogApiOrigin(),
         ),
       );
     }

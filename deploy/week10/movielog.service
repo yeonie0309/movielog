@@ -1,0 +1,23 @@
+[Unit]
+Description=MovieLog NestJS API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=movielog
+Group=movielog
+WorkingDirectory=/opt/movielog
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/movielog/production.env
+ExecStart=/opt/node/bin/node /opt/movielog/dist/main.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

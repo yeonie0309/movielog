@@ -1,0 +1,220 @@
+{
+  "before": {
+    "operation": "snapshot",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 0,
+      "favoriteRows": 0
+    },
+    "installedTriggerCount": 0,
+    "triggerStatement": null
+  },
+  "fault": {
+    "operation": "install",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 0,
+      "favoriteRows": 0
+    },
+    "installedTriggerCount": 1,
+    "triggerStatement": "BEGIN\n          IF NEW.member_id = 1 AND NEW.movie_id = 1999999002\n            AND EXISTS (SELECT 1 FROM rating WHERE member_id=NEW.member_id AND movie_id=NEW.movie_id)\n          THEN SIGNAL SQLSTATE '45000' SET MYSQL_ERRNO=1644,\n            MESSAGE_TEXT='week10_rating_visible_then_second_write_failure';\n          END IF;\n        END"
+  },
+  "afterFailure": {
+    "operation": "snapshot",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 0,
+      "favoriteRows": 0
+    },
+    "installedTriggerCount": 1,
+    "triggerStatement": "BEGIN\n          IF NEW.member_id = 1 AND NEW.movie_id = 1999999002\n            AND EXISTS (SELECT 1 FROM rating WHERE member_id=NEW.member_id AND movie_id=NEW.movie_id)\n          THEN SIGNAL SQLSTATE '45000' SET MYSQL_ERRNO=1644,\n            MESSAGE_TEXT='week10_rating_visible_then_second_write_failure';\n          END IF;\n        END"
+  },
+  "faultRemoved": {
+    "operation": "remove",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 0,
+      "favoriteRows": 0
+    },
+    "installedTriggerCount": 0,
+    "triggerStatement": null
+  },
+  "afterRetry": {
+    "operation": "snapshot",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 1,
+      "favoriteRows": 1
+    },
+    "installedTriggerCount": 0,
+    "triggerStatement": null
+  },
+  "afterDuplicate": {
+    "operation": "snapshot",
+    "fixtureMemberId": 1,
+    "movieId": 1999999002,
+    "rows": {
+      "ratingRows": 1,
+      "favoriteRows": 1
+    },
+    "installedTriggerCount": 0,
+    "triggerStatement": null
+  },
+  "verifiedAtUtc": "2026-12-01T15:31:38.747000+00:00",
+  "httpChecks": [
+    {
+      "label": "실제 두 번째 저장 강제 실패",
+      "method": "POST",
+      "path": "/v8/movie-records",
+      "status": 500,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "COMMON500",
+        "message": "서버 내부 오류가 발생했습니다.",
+        "result": null
+      },
+      "pass": true
+    },
+    {
+      "label": "롤백 후 공개 평점 조회",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": [
+        {
+          "ratingId": 2,
+          "movieId": 1999999001,
+          "score": 5,
+          "comment": "transaction success",
+          "createdAt": "2026-12-01T15:30:53.000Z",
+          "updatedAt": "2026-12-01T15:30:53.000Z"
+        },
+        {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T15:30:49.000Z",
+          "updatedAt": "2026-12-01T15:30:49.000Z"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "label": "롤백 후 즐겨찾기 여부",
+      "method": "GET",
+      "path": "/v8/favorites/1999999002",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "즐겨찾기 여부를 조회했습니다.",
+        "result": {
+          "isFavorite": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "장애 제거 후 같은 요청 재시도",
+      "method": "POST",
+      "path": "/v8/movie-records",
+      "status": 201,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "영화 기록을 저장했습니다.",
+        "result": {
+          "rating": {
+            "ratingId": 4,
+            "movieId": 1999999002,
+            "score": 4,
+            "comment": "real RDS rollback verification",
+            "createdAt": "2026-12-01T15:31:29.000Z",
+            "updatedAt": "2026-12-01T15:31:29.000Z"
+          },
+          "favorite": {
+            "favoriteId": 3,
+            "movieId": 1999999002,
+            "createdAt": "2026-12-01T15:31:29.000Z"
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "재시도 후 평점 조회",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": [
+        {
+          "ratingId": 4,
+          "movieId": 1999999002,
+          "score": 4,
+          "comment": "real RDS rollback verification",
+          "createdAt": "2026-12-01T15:31:29.000Z",
+          "updatedAt": "2026-12-01T15:31:29.000Z"
+        },
+        {
+          "ratingId": 2,
+          "movieId": 1999999001,
+          "score": 5,
+          "comment": "transaction success",
+          "createdAt": "2026-12-01T15:30:53.000Z",
+          "updatedAt": "2026-12-01T15:30:53.000Z"
+        },
+        {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T15:30:49.000Z",
+          "updatedAt": "2026-12-01T15:30:49.000Z"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "label": "재시도 후 즐겨찾기 조회",
+      "method": "GET",
+      "path": "/v8/favorites/1999999002",
+      "status": 200,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "즐겨찾기 여부를 조회했습니다.",
+        "result": {
+          "isFavorite": true
+        }
+      },
+      "pass": true
+    },
+    {
+      "label": "성공 후 중복 요청",
+      "method": "POST",
+      "path": "/v8/movie-records",
+      "status": 409,
+      "cors": "http://localhost:5173",
+      "response": {
+        "isSuccess": false,
+        "code": "RATING409_1",
+        "message": "이미 이 영화에 평점을 남기셨습니다.",
+        "result": null
+      },
+      "pass": true
+    }
+  ],
+  "pass": true
+}
