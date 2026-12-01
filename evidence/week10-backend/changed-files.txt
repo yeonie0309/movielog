@@ -19,6 +19,7 @@ evidence/week10-backend/05-tests-analyze.jpg
 evidence/week10-backend/06-browser-cors.jpg
 evidence/week10-backend/07-aws-rds-security.jpg
 evidence/week10-backend/08-aws-cleanup.jpg
+evidence/week10-backend/09-github-pr.jpg
 evidence/week10-backend/README.md
 evidence/week10-backend/aws-configuration.json
 evidence/week10-backend/backend-lint.txt

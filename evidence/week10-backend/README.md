@@ -12,6 +12,7 @@
 | 05-tests-analyze.jpg | 백엔드91·Flutter116·타입검사·analyze | 실습 인증 세 번째 불렛 |
 | 08-aws-cleanup.jpg | AWS 실제 조회로 삭제 확인 | 실습 인증 세 번째 불렛 |
 | 04-movie-records.jpg | 기록 저장 성공·중복409·후속조회 유지 | Challenge Mission·미션 기록 |
+| 09-github-pr.jpg | 실제 생성된 PR #24 | 미션 기록 PR 링크 아래 |
 
 01은 실제 서버 Swagger이며 06은 실제 브라우저 네트워크 검증 페이지다. 나머지는 실제 API 응답·CLI 실행 기록을 읽는 **증빙 뷰어의 브라우저 캡처**다. 터미널 앱·AWS Console·Postman 데스크톱 캡처로 표시하지 않는다. 실행 원문은 함께 제공하는 txt/json에서 확인할 수 있다.
 

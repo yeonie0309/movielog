@@ -126,7 +126,9 @@ Amazon Linux에 기본 설치된 curl-minimal과 일반 curl 패키지가 충돌
 > 6. curl 결과와 별개로 localhost:5173의 브라우저가 배포 API 응답을 읽는지 확인했다. 실제 Flutter UI의 모든 동작을 시연한 자료와는 구분했다.
 > 7. 증빙의 JWT·비밀번호를 가리고 코드·제출 파일을 점검했다. 사용자와 합의한 검증 후 삭제 계획에 따라 실습 리소스를 정리했다.
 
-PR 링크는 생성 후 같은 탭 끝에 붙인다.
+PR: https://github.com/yeonie0309/movielog/pull/24
+
+![실제 GitHub PR](evidence/week10-backend/09-github-pr.jpg)
 
 ## 10. 워크북 제출
 
