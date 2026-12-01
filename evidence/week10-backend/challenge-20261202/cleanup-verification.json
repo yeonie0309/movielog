@@ -1,0 +1,12 @@
+{
+  "verifiedAtUtc": "2026-12-01T15:34:25.970070+00:00",
+  "scope": "movielog-pe10-challenge-20261202",
+  "ec2State": "terminated",
+  "remainingRds": 0,
+  "remainingEbsVolumes": 0,
+  "remainingRdsSnapshots": 0,
+  "remainingSecurityGroups": 0,
+  "remainingKeyPairs": 0,
+  "remainingDbSubnetGroups": 0,
+  "apiStatus": "verification complete; resources deleted; API URL no longer operational"
+}

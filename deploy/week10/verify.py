@@ -6,7 +6,7 @@ import urllib.error
 import urllib.request
 import provision as p
 
-EVIDENCE=p.ROOT.parent.parent/'evidence/week10-backend'
+EVIDENCE=p.EVIDENCE
 EVIDENCE.mkdir(parents=True,exist_ok=True)
 RESULTS=[]
 BASE='http://'+p.state['public_ip']+':3000'

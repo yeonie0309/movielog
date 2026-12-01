@@ -30,7 +30,7 @@ def remote_setup():
       'sudo rm /tmp/week10/bootstrap.json /tmp/week10/production.env && '
       'sudo systemctl enable --now movielog && /opt/node/bin/node --version && '
       'sudo systemctl is-enabled movielog && sudo systemctl is-active movielog'])
-    (p.ROOT.parent.parent/'evidence/week10-backend/service-start.txt').write_text(result)
+    (p.EVIDENCE/'service-start.txt').write_text(result)
     print('RDS initialized explicitly; non-root systemd service started. SSH session closed.')
 
 if __name__=='__main__':remote_setup()

@@ -43,3 +43,19 @@ flutter run -d chrome --web-port 5173 --dart-define=MOVIELOG_API_BASE_URL=http:/
 - 로컬 Node와 EC2 Node의 major를 맞추고 EC2에서는 잠금 파일로 운영 의존성을 다시 설치한다. 로컬 node_modules를 복사하지 않는다.
 
 참고: [NestJS 환경 설정](https://docs.nestjs.com/techniques/configuration), [EC2와 RDS 연결](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.EC2.html), [RDS MySQL TLS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.SSL.html), [RDS 요금](https://aws.amazon.com/rds/mysql/pricing/), [IPv4 요금](https://aws.amazon.com/vpc/pricing/).
+
+## 선택 미션의 실제 RDS 롤백 검증 재현
+
+별도의 리소스 생성·관리자 비밀값 전송·일시적인 DB 트리거 변경·리소스 삭제 승인을 받은 폐기용 실습에서만 수행한다. 원래 실습의 삭제된 상태 파일을 재사용하지 않는다.
+
+`MOVIELOG_LAB_RUN=challenge-20261202`를 동일하게 지정하면 새 리소스 이름과 `.local/challenge-20261202`의 비공개 상태, 별도 증빙 폴더를 사용한다. 기본 실습의 기존 사진·응답 파일은 덮어쓰지 않는다.
+
+1. 승인된 새 EC2/RDS에 동일 빌드를 배포하고 `start.py`로 초기화한다.
+2. `verify.py`로 기본 API 흐름을 검증하고 전용 테스트 회원을 생성한다.
+3. `verify-rollback.py`는 테스트 회원과 영화 `1999999002`에만 적용되는 임시 BEFORE INSERT 트리거를 설치한다. 같은 트랜잭션에서 앞선 평점 INSERT가 보일 때만 즐겨찾기 저장을 실패시킨다.
+4. 실제 HTTP 500 이후 DB에서 해당 평점·즐겨찾기 모두 0건인지 확인하고 API로도 재조회한다.
+5. 트리거를 제거하고 같은 요청을 재시도한다. 201 응답과 각 1건 저장을 확인하고, 중복 요청 409 이후 각 1건 유지를 확인한다.
+6. 관리자 비밀 파일과 트리거는 finally에서 제거한다. 실행 결과는 `rollback-verification.json`에 저장하며 비밀번호·JWT·DB endpoint는 포함하지 않는다.
+7. 증빙을 확보하면 `cleanup.py delete-approved`, 삭제 완료 후 `audit-cleanup.py`로 전용 리소스 잔여 0건을 확인하고 로컬 임시 자격 증명을 제거한다.
+
+트리거는 테스트 도구이며 애플리케이션 배포 스키마나 서비스 코드에는 포함하지 않는다. 공유 DB나 기존 사용자의 데이터에 적용하지 않는다.

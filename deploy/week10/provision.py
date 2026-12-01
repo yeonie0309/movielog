@@ -1,6 +1,7 @@
 """Approved, isolated week-10 lab. Private state is never submission evidence."""
 import json
 import os
+import re
 from pathlib import Path
 import secrets
 import subprocess
@@ -8,13 +9,20 @@ import sys
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent
-PRIVATE = ROOT / '.local'
+RUN = os.environ.get('MOVIELOG_LAB_RUN', '')
+if RUN and not re.fullmatch(r'[a-z][a-z0-9-]{0,32}', RUN):
+    raise ValueError('Invalid lab run name')
+PRIVATE = ROOT / '.local' / RUN if RUN else ROOT / '.local'
 PRIVATE.mkdir(mode=0o700, exist_ok=True)
 os.chmod(PRIVATE, 0o700)
 STATE = PRIVATE / 'state.json'
 state = json.loads(STATE.read_text()) if STATE.exists() else {}
 PROFILE, REGION = 'umc-infra', 'ap-southeast-2'
-NAME = 'movielog-pe10-20261201'
+NAME = 'movielog-pe10-' + RUN if RUN else 'movielog-pe10-20261201'
+EVIDENCE = ROOT.parent.parent / 'evidence/week10-backend'
+if RUN:
+    EVIDENCE = EVIDENCE / RUN
+EVIDENCE.mkdir(parents=True, exist_ok=True)
 
 def save():
     STATE.touch(mode=0o600, exist_ok=True)
