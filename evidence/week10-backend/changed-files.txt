@@ -25,6 +25,7 @@ evidence/week10-backend/08-aws-cleanup.jpg
 evidence/week10-backend/09-github-pr.jpg
 evidence/week10-backend/10-rds-rollback.jpg
 evidence/week10-backend/11-challenge-cleanup.jpg
+evidence/week10-backend/12-pr-challenge-updated.jpg
 evidence/week10-backend/README.md
 evidence/week10-backend/aws-configuration.json
 evidence/week10-backend/backend-lint.txt

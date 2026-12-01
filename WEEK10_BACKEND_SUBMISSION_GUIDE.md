@@ -137,7 +137,7 @@ Amazon Linux에 기본 설치된 curl-minimal과 일반 curl 패키지가 충돌
 
 PR: https://github.com/yeonie0309/movielog/pull/24
 
-![실제 GitHub PR](evidence/week10-backend/09-github-pr.jpg)
+![선택 미션까지 반영한 GitHub PR](evidence/week10-backend/12-pr-challenge-updated.jpg)
 
 ## 10. 워크북 제출
 

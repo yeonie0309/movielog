@@ -15,6 +15,7 @@
 | 10-rds-rollback.jpg | 실제 RDS 두 번째 쓰기 실패·전체 롤백·재시도 | Challenge Mission·미션 기록·추가 트러블슈팅 |
 | 11-challenge-cleanup.jpg | 12/2 선택 미션 임시 리소스 삭제 확인 | 실습 인증 세 번째 불렛·미션 기록 |
 | 09-github-pr.jpg | 실제 생성된 PR #24 | 미션 기록 PR 링크 아래 |
+| 12-pr-challenge-updated.jpg | 선택 미션까지 반영된 최신 PR #24 | 미션 기록 PR 링크 아래, 09 대신 사용 |
 
 01은 실제 서버 Swagger이며 06은 실제 브라우저 네트워크 검증 페이지다. 나머지는 실제 API 응답·CLI 실행 기록을 읽는 **증빙 뷰어의 브라우저 캡처**다. 터미널 앱·AWS Console·Postman 데스크톱 캡처로 표시하지 않는다. 실행 원문은 함께 제공하는 txt/json에서 확인할 수 있다.
 
