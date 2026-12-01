@@ -11,7 +11,7 @@ const { Favorite } = require(path.join(dist, "entity/favorite.entity"));
 const { configureApp } = require(path.join(dist, "configure-app"));
 const { configureSwagger } = require(path.join(dist, "swagger"));
 
-async function memoryApp() {
+async function memoryApp(env = process.env) {
   // SQLite AUTOINCREMENT requires INTEGER. Only generated PK metadata is adapted.
   // Same production classes, relations, UNIQUE indexes, services and guards are used.
   // Restoration prevents leaking this test-only compatibility adjustment.
@@ -66,8 +66,8 @@ async function memoryApp() {
     });
   }
   const app = fixture.createNestApplication({ logger: false });
-  configureApp(app);
-  const document = configureSwagger(app);
+  configureApp(app, env);
+  const document = configureSwagger(app, env.API_PREFIX);
   await app.init();
   const db = fixture.get(DataSource);
   return {

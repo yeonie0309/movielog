@@ -1,0 +1,43 @@
+{
+  "region": "ap-southeast-2",
+  "ec2": {
+    "type": "t4g.micro",
+    "volumeGb": 8,
+    "node": "24.15.0",
+    "systemd": "active, enabled; SSH session closed"
+  },
+  "rds": {
+    "engine": "mysql",
+    "version": "8.4.7",
+    "class": "db.t4g.micro",
+    "database": "movie_db",
+    "publiclyAccessible": false,
+    "encrypted": true,
+    "multiAz": false,
+    "storageGb": 20
+  },
+  "ingress": [
+    {
+      "role": "application",
+      "rules": [
+        {
+          "port": 22,
+          "source": "tester IPv4 /32 only"
+        },
+        {
+          "port": 3000,
+          "source": "tester IPv4 /32 only"
+        }
+      ]
+    },
+    {
+      "role": "database",
+      "rules": [
+        {
+          "port": 3306,
+          "source": "EC2 security group only"
+        }
+      ]
+    }
+  ]
+}

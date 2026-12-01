@@ -1,0 +1,1 @@
+Dedicated EC2 and RDS deletion completed. Follow-up AWS queries confirm no remaining lab disks, RDS snapshots, security groups, key pairs or DB subnet groups. See cleanup-verification.json.

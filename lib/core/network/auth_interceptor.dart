@@ -8,16 +8,19 @@ class AuthInterceptor extends Interceptor {
     this.storage, {
     required this.sessionVersion,
     required this.onExpired,
-  });
+    Uri? trustedOrigin,
+  }) : trustedOrigin =
+           trustedOrigin ?? Uri.parse('https://workbook.devnoco.com');
   final TokenStorage storage;
   final int Function() sessionVersion;
   final Future<void> Function(int version) onExpired;
+  final Uri trustedOrigin;
 
   bool _protected(RequestOptions options) {
     final uri = options.uri;
-    return uri.scheme == 'https' &&
-        uri.port == 443 &&
-        uri.host == 'workbook.devnoco.com' &&
+    return uri.scheme == trustedOrigin.scheme &&
+        uri.port == trustedOrigin.port &&
+        uri.host == trustedOrigin.host &&
         RegExp(
           r'^/v[78]/(members/me|ratings(?:/\d+)?|favorites(?:/\d+)?|movie-records)$',
         ).hasMatch(uri.path);

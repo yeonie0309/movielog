@@ -8,9 +8,14 @@ abstract interface class TokenStorage {
 
 class SecureTokenStorage implements TokenStorage {
   SecureTokenStorage([FlutterSecureStorage? storage])
-    : _storage = storage ?? const FlutterSecureStorage();
+    : _storage = storage ?? const FlutterSecureStorage(),
+      _key = 'movielog.access_token';
+
+  SecureTokenStorage.forApiOrigin(Uri origin, [FlutterSecureStorage? storage])
+    : _storage = storage ?? const FlutterSecureStorage(),
+      _key = 'movielog.access_token.${origin.origin}';
   final FlutterSecureStorage _storage;
-  static const _key = 'movielog.access_token';
+  final String _key;
 
   @override
   Future<void> saveAccessToken(String token) =>

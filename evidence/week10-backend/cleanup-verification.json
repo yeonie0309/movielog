@@ -1,0 +1,13 @@
+{
+  "verifiedAtUtc": "2026-12-01T14:38:55.219573+00:00",
+  "scope": "movielog-pe10-20261201 only",
+  "ec2State": "terminated",
+  "remainingRds": 0,
+  "remainingEbsVolumes": 0,
+  "remainingRdsSnapshots": 0,
+  "remainingSecurityGroups": 0,
+  "remainingKeyPairs": 0,
+  "remainingDbSubnetGroups": 0,
+  "apiStatus": "verification completed; EC2/RDS deleted, URL no longer serves API",
+  "billingNote": "Final billed cost can lag; no claim of zero accrued cost."
+}

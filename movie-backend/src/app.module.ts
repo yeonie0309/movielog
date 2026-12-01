@@ -17,10 +17,15 @@ import { jwtOptions } from "./auth/jwt-options";
 import { AuthGuard } from "./auth/auth.guard";
 import { AuthController } from "./controller/auth.controller";
 import { AuthService } from "./service/auth.service";
+import { databaseOptions, environmentFiles, validateEnvironment } from "./config/environment";
 
 @Module({
   imports: [
-    ConfigModule.forRoot({ isGlobal: true }),
+    ConfigModule.forRoot({
+      isGlobal: true,
+      envFilePath: environmentFiles(),
+      validate: validateEnvironment,
+    }),
     JwtModule.registerAsync({
       global: true,
       inject: [ConfigService],
@@ -28,18 +33,7 @@ import { AuthService } from "./service/auth.service";
     }),
     TypeOrmModule.forRootAsync({
       inject: [ConfigService],
-      useFactory: (config: ConfigService) => ({
-        type: "mysql",
-        host: config.get("DB_HOST", "127.0.0.1"),
-        port: Number(config.get("DB_PORT", 3307)),
-        username: config.get("DB_USER", "umc_week2"),
-        password: config.get("DB_PASSWORD", ""),
-        database: config.get("DB_NAME", "umc_movie"),
-        entities: [Member, Rating, Favorite],
-        synchronize: false,
-        charset: "utf8mb4",
-        timezone: "Z",
-      }),
+      useFactory: databaseOptions,
     }),
     TypeOrmModule.forFeature([Member, Rating, Favorite]),
   ],

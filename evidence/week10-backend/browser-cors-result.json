@@ -1,0 +1,106 @@
+{
+  "origin": "http://localhost:5173",
+  "result": "PASS — 6개 실제 응답 읽기 성공",
+  "checks": [
+    {
+      "name": "토큰 없음",
+      "method": "GET",
+      "path": "/v8/members/me",
+      "status": 401,
+      "browserRead": true,
+      "response": {
+        "isSuccess": false,
+        "code": "AUTH401_2",
+        "message": "로그인이 필요한 요청입니다.",
+        "result": null
+      }
+    },
+    {
+      "name": "로그인 회원 조회",
+      "method": "GET",
+      "path": "/v8/members/me",
+      "status": 200,
+      "browserRead": true,
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "회원 정보를 조회했습니다.",
+        "result": {
+          "email": "deploy-4bec14e2@example.com",
+          "nickname": "배포4bec14e2",
+          "createdAt": "2026-12-01T14:32:10.000Z"
+        }
+      }
+    },
+    {
+      "name": "회원 평점 조회",
+      "method": "GET",
+      "path": "/v8/members/1/ratings",
+      "status": 200,
+      "browserRead": true,
+      "response": [
+        {
+          "ratingId": 2,
+          "movieId": 1999999001,
+          "score": 5,
+          "comment": "transaction success",
+          "createdAt": "2026-12-01T14:32:18.000Z",
+          "updatedAt": "2026-12-01T14:32:18.000Z"
+        },
+        {
+          "ratingId": 1,
+          "movieId": 550,
+          "score": 4,
+          "comment": "EC2 + private RDS 검증",
+          "createdAt": "2026-12-01T14:32:14.000Z",
+          "updatedAt": "2026-12-01T14:32:14.000Z"
+        }
+      ]
+    },
+    {
+      "name": "즐겨찾기 등록",
+      "method": "POST",
+      "path": "/v8/favorites",
+      "status": 201,
+      "browserRead": true,
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON201",
+        "message": "즐겨찾기를 등록했습니다.",
+        "result": {
+          "favoriteId": 3,
+          "movieId": 1999999010,
+          "createdAt": "2026-12-01T14:34:33.000Z"
+        }
+      }
+    },
+    {
+      "name": "즐겨찾기 재조회",
+      "method": "GET",
+      "path": "/v8/favorites/1999999010",
+      "status": 200,
+      "browserRead": true,
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "즐겨찾기 여부를 조회했습니다.",
+        "result": {
+          "isFavorite": true
+        }
+      }
+    },
+    {
+      "name": "테스트 즐겨찾기 해제",
+      "method": "DELETE",
+      "path": "/v8/favorites/1999999010",
+      "status": 200,
+      "browserRead": true,
+      "response": {
+        "isSuccess": true,
+        "code": "COMMON200",
+        "message": "즐겨찾기를 해제했습니다.",
+        "result": null
+      }
+    }
+  ]
+}

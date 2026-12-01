@@ -1,0 +1,23 @@
+{
+  "database": "movie_db",
+  "tls": "TLS_AES_256_GCM_SHA384",
+  "tables": [
+    {
+      "Tables_in_movie_db": "favorite"
+    },
+    {
+      "Tables_in_movie_db": "member"
+    },
+    {
+      "Tables_in_movie_db": "rating"
+    }
+  ],
+  "grants": [
+    {
+      "Grants for movie_app@%": "GRANT USAGE ON *.* TO `movie_app`@`%`"
+    },
+    {
+      "Grants for movie_app@%": "GRANT SELECT, INSERT, UPDATE, DELETE ON `movie_db`.* TO `movie_app`@`%`"
+    }
+  ]
+}
