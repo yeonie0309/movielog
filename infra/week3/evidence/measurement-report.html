@@ -1,0 +1,63 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>Infra3 실제 측정 증빙</title><style>body{font:17px -apple-system,sans-serif;background:#f4f7fb;color:#12223b;margin:35px}section{display:none;background:white;padding:24px;border-radius:14px;margin:18px 0}section:target{display:block} table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #d9e2ef;padding:12px;text-align:left}th{background:#eaf0fb}p{line-height:1.65}small{color:#465a76}</style><h1>Infra 3주차 · 실제 실행 결과</h1><p>실행 원시 JSON을 계산한 증빙 뷰어입니다. AWS 콘솔·터미널 원본 화면이 아닙니다.</p><section id="baseline"><h2>baseline</h2><p>실제 실행 JSON 계산 뷰어 · AWS 콘솔/터미널 원본 화면 아님</p><table><tr><th>단계</th><th>목표 RPS</th><th>201 처리량</th><th>p99 ms</th><th>실패율(건수)</th><th>미전송</th><th>발생기 CPU</th><th>DB 연결/실행</th></tr><tr><td>baseline</td><td>200</td><td>199.67</td><td>39</td><td>0.00000% (0건)</td><td>8</td><td>32.4%</td><td>24/4</td></tr><tr><td>baseline</td><td>400</td><td>397.57</td><td>44</td><td>0.00000% (0건)</td><td>84</td><td>46.8%</td><td>24/8</td></tr><tr><td>baseline</td><td>600</td><td>586.96</td><td>514</td><td>0.00000% (0건)</td><td>508</td><td>62.7%</td><td>24/7</td></tr><tr><td>baseline</td><td>800</td><td>665.93</td><td>4656</td><td>0.00000% (0건)</td><td>2787</td><td>82.9%</td><td>24/7</td></tr><tr><td>baseline</td><td>1000</td><td>457.34</td><td>4958</td><td>26.62342% (7470건)</td><td>11940</td><td>100.1%</td><td>24/14</td></tr></table><p>동일 앱2대 / 부하1대 / CPU Unlimited / 40초 / timeout5초. 미전송은 HTTP 실패와 구분합니다.</p></section><section id="pool"><h2>pool</h2><p>실제 실행 JSON 계산 뷰어 · AWS 콘솔/터미널 원본 화면 아님</p><table><tr><th>단계</th><th>목표 RPS</th><th>201 처리량</th><th>p99 ms</th><th>실패율(건수)</th><th>미전송</th><th>발생기 CPU</th><th>DB 연결/실행</th></tr><tr><td>pool</td><td>200</td><td>199.61</td><td>322</td><td>0.00000% (0건)</td><td>12</td><td>31.9%</td><td>44/5</td></tr><tr><td>pool</td><td>400</td><td>397.63</td><td>79</td><td>0.00000% (0건)</td><td>88</td><td>47.0%</td><td>44/8</td></tr><tr><td>pool</td><td>600</td><td>586.28</td><td>202</td><td>0.00000% (0건)</td><td>540</td><td>61.8%</td><td>44/20</td></tr><tr><td>pool</td><td>800</td><td>708.05</td><td>1578</td><td>0.00000% (0건)</td><td>3170</td><td>87.4%</td><td>44/10</td></tr><tr><td>pool</td><td>1000</td><td>672.25</td><td>4936</td><td>0.24413% (72건)</td><td>10543</td><td>96.0%</td><td>44/19</td></tr><tr><td>pool</td><td>1200</td><td>653.52</td><td>4760</td><td>5.08787% (1520건)</td><td>18124</td><td>94.6%</td><td>44/7</td></tr></table><p>동일 앱2대 / 부하1대 / CPU Unlimited / 40초 / timeout5초. 미전송은 HTTP 실패와 구분합니다.</p></section><section id="optimized"><h2>optimized</h2><p>실제 실행 JSON 계산 뷰어 · AWS 콘솔/터미널 원본 화면 아님</p><table><tr><th>단계</th><th>목표 RPS</th><th>201 처리량</th><th>p99 ms</th><th>실패율(건수)</th><th>미전송</th><th>발생기 CPU</th><th>DB 연결/실행</th></tr><tr><td>optimized</td><td>200</td><td>199.68</td><td>33</td><td>0.00000% (0건)</td><td>11</td><td>32.0%</td><td>22/4</td></tr><tr><td>optimized</td><td>400</td><td>396.53</td><td>121</td><td>0.00000% (0건)</td><td>127</td><td>46.9%</td><td>44/4</td></tr><tr><td>optimized</td><td>600</td><td>589.56</td><td>72</td><td>0.00000% (0건)</td><td>410</td><td>61.7%</td><td>44/27</td></tr><tr><td>optimized</td><td>800</td><td>764.76</td><td>154</td><td>0.00324% (1건)</td><td>1137</td><td>73.5%</td><td>44/8</td></tr><tr><td>optimized</td><td>1000</td><td>856.70</td><td>106</td><td>0.00000% (0건)</td><td>5714</td><td>79.7%</td><td>44/8</td></tr><tr><td>optimized</td><td>1200</td><td>841.98</td><td>359</td><td>0.00000% (0건)</td><td>14297</td><td>82.5%</td><td>45/11</td></tr></table><p>동일 앱2대 / 부하1대 / CPU Unlimited / 40초 / timeout5초. 미전송은 HTTP 실패와 구분합니다.</p></section><section id="sql"><h2>실제 MySQL SQL 수와 무결성 검증</h2><h3>baseline</h3><pre>{
+  &quot;at&quot;: &quot;2026-12-04T13:40:01.589Z&quot;,
+  &quot;version&quot;: &quot;infra3-baseline&quot;,
+  &quot;operationCount&quot;: {
+    &quot;total&quot;: 9,
+    &quot;statements&quot;: {
+      &quot;START&quot;: 1,
+      &quot;SELECT&quot;: 5,
+      &quot;INSERT&quot;: 2,
+      &quot;COMMIT&quot;: 1
+    },
+    &quot;memberReads&quot;: 1,
+    &quot;existenceReads&quot;: 2
+  },
+  &quot;duplicate&quot;: {
+    &quot;status&quot;: 409,
+    &quot;code&quot;: &quot;RATING409_1&quot;
+  },
+  &quot;secondWrite&quot;: {
+    &quot;status&quot;: 409,
+    &quot;code&quot;: &quot;FAVORITE409_1&quot;
+  },
+  &quot;rolledBackRatingCount&quot;: 0,
+  &quot;missing&quot;: {
+    &quot;status&quot;: 404,
+    &quot;code&quot;: &quot;MEMBER404_1&quot;
+  },
+  &quot;maxConnections&quot;: 60,
+  &quot;maxUsedConnections&quot;: 6,
+  &quot;syntheticTestRowsRemoved&quot;: true
+}
+</pre><h3>optimized</h3><pre>{
+  &quot;at&quot;: &quot;2026-12-04T13:38:31.186Z&quot;,
+  &quot;version&quot;: &quot;infra3-optimized&quot;,
+  &quot;operationCount&quot;: {
+    &quot;total&quot;: 6,
+    &quot;statements&quot;: {
+      &quot;START&quot;: 1,
+      &quot;INSERT&quot;: 2,
+      &quot;SELECT&quot;: 2,
+      &quot;COMMIT&quot;: 1
+    },
+    &quot;memberReads&quot;: 0,
+    &quot;existenceReads&quot;: 0
+  },
+  &quot;duplicate&quot;: {
+    &quot;status&quot;: 409,
+    &quot;code&quot;: &quot;RATING409_1&quot;
+  },
+  &quot;secondWrite&quot;: {
+    &quot;status&quot;: 409,
+    &quot;code&quot;: &quot;FAVORITE409_1&quot;
+  },
+  &quot;rolledBackRatingCount&quot;: 0,
+  &quot;missing&quot;: {
+    &quot;status&quot;: 404,
+    &quot;code&quot;: &quot;MEMBER404_1&quot;
+  },
+  &quot;maxConnections&quot;: 60,
+  &quot;maxUsedConnections&quot;: 6,
+  &quot;syntheticTestRowsRemoved&quot;: true
+}
+</pre></section><small>근거: vpc-*.json / samples-*.json / mysql-contract-*.json / measurement-summary.json</small></html>

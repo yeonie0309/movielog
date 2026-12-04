@@ -1,0 +1,32 @@
+SSM command 9bef8b3d-320e-4223-b7c5-868a2d964ae9 on i-050b9b30fb5a583ea
+{
+  "at": "2026-12-04T13:38:31.186Z",
+  "version": "infra3-optimized",
+  "operationCount": {
+    "total": 6,
+    "statements": {
+      "START": 1,
+      "INSERT": 2,
+      "SELECT": 2,
+      "COMMIT": 1
+    },
+    "memberReads": 0,
+    "existenceReads": 0
+  },
+  "duplicate": {
+    "status": 409,
+    "code": "RATING409_1"
+  },
+  "secondWrite": {
+    "status": 409,
+    "code": "FAVORITE409_1"
+  },
+  "rolledBackRatingCount": 0,
+  "missing": {
+    "status": 404,
+    "code": "MEMBER404_1"
+  },
+  "maxConnections": 60,
+  "maxUsedConnections": 6,
+  "syntheticTestRowsRemoved": true
+}

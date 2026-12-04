@@ -1,0 +1,775 @@
+{
+  "conditions": {
+    "apps": 2,
+    "instanceType": "t4g.micro",
+    "loadGeneratorCount": 1,
+    "cpuMode": "unlimited",
+    "stageSeconds": 40,
+    "timeoutMs": 5000,
+    "pool": {
+      "baseline": 10,
+      "pool": 20,
+      "optimized": 20
+    },
+    "databaseMaxConnections": 60
+  },
+  "rows": [
+    {
+      "phase": "baseline",
+      "targetRps": 200,
+      "startKst": "2026-12-04T22:40:16.814000+09:00",
+      "throughputRps": 199.6652259724686,
+      "sentRps": 199.8,
+      "p95Ms": 22,
+      "p99Ms": 39,
+      "totals": {
+        "sent": 7992,
+        "success": 7992,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 8
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.1,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 32.353906113373476,
+        "hostCpuPercent": 10.002703433360372,
+        "freeMemoryBytes": 655388672
+      },
+      "sampleCount": 40,
+      "appCpuMean": 22.373076453206227,
+      "appCpuMax": 38.372093023255815,
+      "threadsConnectedMax": 24,
+      "threadsRunningMax": 4,
+      "maxUsedConnections": 24,
+      "eventLoopP99MaxSeconds": 0.015613951
+    },
+    {
+      "phase": "baseline",
+      "targetRps": 400,
+      "startKst": "2026-12-04T22:41:03.379000+09:00",
+      "throughputRps": 397.5720030974446,
+      "sentRps": 397.9,
+      "p95Ms": 23,
+      "p99Ms": 44,
+      "totals": {
+        "sent": 15916,
+        "success": 15916,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 84
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.525,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 46.84650413408938,
+        "hostCpuPercent": 16.664373193890192,
+        "freeMemoryBytes": 656359424
+      },
+      "sampleCount": 40,
+      "appCpuMean": 38.04376323520404,
+      "appCpuMax": 48.711943793911004,
+      "threadsConnectedMax": 24,
+      "threadsRunningMax": 8,
+      "maxUsedConnections": 24,
+      "eventLoopP99MaxSeconds": 0.013869055
+    },
+    {
+      "phase": "baseline",
+      "targetRps": 600,
+      "startKst": "2026-12-04T22:41:48.985000+09:00",
+      "throughputRps": 586.9624965644754,
+      "sentRps": 587.3,
+      "p95Ms": 225,
+      "p99Ms": 514,
+      "totals": {
+        "sent": 23492,
+        "success": 23492,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 508
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 2.1166666666666667,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 62.72978037628364,
+        "hostCpuPercent": 24.51117318435754,
+        "freeMemoryBytes": 651022336
+      },
+      "sampleCount": 38,
+      "appCpuMean": 47.37075121403288,
+      "appCpuMax": 58.554216867469876,
+      "threadsConnectedMax": 24,
+      "threadsRunningMax": 7,
+      "maxUsedConnections": 25,
+      "eventLoopP99MaxSeconds": 0.021102591
+    },
+    {
+      "phase": "baseline",
+      "targetRps": 800,
+      "startKst": "2026-12-04T22:42:34.299000+09:00",
+      "throughputRps": 665.9299596709882,
+      "sentRps": 730.675,
+      "p95Ms": 4553,
+      "p99Ms": 4656,
+      "totals": {
+        "sent": 29227,
+        "success": 29227,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 11210,
+        "dropped": 2787
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 8.705566314737302,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 82.9251589236483,
+        "hostCpuPercent": 37.12858926342072,
+        "freeMemoryBytes": 578158592
+      },
+      "sampleCount": 40,
+      "appCpuMean": 52.21438432053788,
+      "appCpuMax": 59.36739659367396,
+      "threadsConnectedMax": 24,
+      "threadsRunningMax": 7,
+      "maxUsedConnections": 25,
+      "eventLoopP99MaxSeconds": 0.023363583
+    },
+    {
+      "phase": "baseline",
+      "targetRps": 1000,
+      "startKst": "2026-12-04T22:43:25.197000+09:00",
+      "throughputRps": 457.3383388497678,
+      "sentRps": 701.45,
+      "p95Ms": 4525,
+      "p99Ms": 4958,
+      "totals": {
+        "sent": 28058,
+        "success": 20588,
+        "failure": 7470,
+        "byType": {
+          "network": 0,
+          "timeout": 7470,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 12658,
+        "dropped": 11940
+      },
+      "errorPercent": 26.623422909687076,
+      "droppedPercent": 29.851492574628733,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 100.0780127507386,
+        "hostCpuPercent": 48.64357017028773,
+        "freeMemoryBytes": 551911424
+      },
+      "sampleCount": 40,
+      "appCpuMean": 53.920322056362465,
+      "appCpuMax": 68.13725490196079,
+      "threadsConnectedMax": 24,
+      "threadsRunningMax": 14,
+      "maxUsedConnections": 25,
+      "eventLoopP99MaxSeconds": 0.025968639
+    },
+    {
+      "phase": "pool",
+      "targetRps": 200,
+      "startKst": "2026-12-04T22:45:26.029000+09:00",
+      "throughputRps": 199.61017542106052,
+      "sentRps": 199.7,
+      "p95Ms": 25,
+      "p99Ms": 322,
+      "totals": {
+        "sent": 7988,
+        "success": 7988,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 12
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.15,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 31.872077565095708,
+        "hostCpuPercent": 10.436534586971124,
+        "freeMemoryBytes": 649990144
+      },
+      "sampleCount": 40,
+      "appCpuMean": 24.482915141039715,
+      "appCpuMax": 38.57493857493858,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 5,
+      "maxUsedConnections": 44,
+      "eventLoopP99MaxSeconds": 0.020594687
+    },
+    {
+      "phase": "pool",
+      "targetRps": 400,
+      "startKst": "2026-12-04T22:46:12.667000+09:00",
+      "throughputRps": 397.6310068221006,
+      "sentRps": 397.8,
+      "p95Ms": 24,
+      "p99Ms": 79,
+      "totals": {
+        "sent": 15912,
+        "success": 15912,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 88
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.55,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 46.97722717844916,
+        "hostCpuPercent": 15.708918881313483,
+        "freeMemoryBytes": 651169792
+      },
+      "sampleCount": 40,
+      "appCpuMean": 37.31172406389897,
+      "appCpuMax": 47.29064039408867,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 8,
+      "maxUsedConnections": 44,
+      "eventLoopP99MaxSeconds": 0.015376383
+    },
+    {
+      "phase": "pool",
+      "targetRps": 600,
+      "startKst": "2026-12-04T22:46:59.896000+09:00",
+      "throughputRps": 586.2758327710723,
+      "sentRps": 586.525,
+      "p95Ms": 76,
+      "p99Ms": 202,
+      "totals": {
+        "sent": 23461,
+        "success": 23461,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 540
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 2.2499062539060874,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 61.846795112077366,
+        "hostCpuPercent": 24.34540389972145,
+        "freeMemoryBytes": 638095360
+      },
+      "sampleCount": 40,
+      "appCpuMean": 45.18688430538391,
+      "appCpuMax": 54.50346420323326,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 20,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.016809983
+    },
+    {
+      "phase": "pool",
+      "targetRps": 800,
+      "startKst": "2026-12-04T22:47:46.757000+09:00",
+      "throughputRps": 708.0508890853719,
+      "sentRps": 720.725,
+      "p95Ms": 1499,
+      "p99Ms": 1578,
+      "totals": {
+        "sent": 28829,
+        "success": 28829,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 11558,
+        "dropped": 3170
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 9.906559579986874,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 87.36018518518517,
+        "hostCpuPercent": 42.924408246373126,
+        "freeMemoryBytes": 612356096
+      },
+      "sampleCount": 40,
+      "appCpuMean": 53.1842816495844,
+      "appCpuMax": 63.366336633663366,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 10,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.030343167
+    },
+    {
+      "phase": "pool",
+      "targetRps": 1000,
+      "startKst": "2026-12-04T22:48:34.728000+09:00",
+      "throughputRps": 672.2495144521878,
+      "sentRps": 737.325,
+      "p95Ms": 4843,
+      "p99Ms": 4936,
+      "totals": {
+        "sent": 29493,
+        "success": 29421,
+        "failure": 72,
+        "byType": {
+          "network": 0,
+          "timeout": 72,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 25889,
+        "dropped": 10543
+      },
+      "errorPercent": 0.24412572474824534,
+      "droppedPercent": 26.33379958037766,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 95.96290643208042,
+        "hostCpuPercent": 46.44657863145258,
+        "freeMemoryBytes": 526934016
+      },
+      "sampleCount": 38,
+      "appCpuMean": 56.67398232101385,
+      "appCpuMax": 65.37530266343825,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 19,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.029097983
+    },
+    {
+      "phase": "pool",
+      "targetRps": 1200,
+      "startKst": "2026-12-04T22:49:23.039000+09:00",
+      "throughputRps": 653.5217110721859,
+      "sentRps": 746.875,
+      "p95Ms": 4584,
+      "p99Ms": 4760,
+      "totals": {
+        "sent": 29875,
+        "success": 28355,
+        "failure": 1520,
+        "byType": {
+          "network": 0,
+          "timeout": 1519,
+          "server": 1,
+          "client": 0
+        },
+        "slow": 9921,
+        "dropped": 18124
+      },
+      "errorPercent": 5.087866108786611,
+      "droppedPercent": 37.75911998166629,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 94.63702406195262,
+        "hostCpuPercent": 46.25948680881822,
+        "freeMemoryBytes": 562167808
+      },
+      "sampleCount": 40,
+      "appCpuMean": 52.620953116674094,
+      "appCpuMax": 60,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 7,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.025083903
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 200,
+      "startKst": "2026-12-04T22:51:02.374000+09:00",
+      "throughputRps": 199.67508122969258,
+      "sentRps": 199.725,
+      "p95Ms": 17,
+      "p99Ms": 33,
+      "totals": {
+        "sent": 7989,
+        "success": 7989,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 11
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.1375,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 31.985456135966007,
+        "hostCpuPercent": 10.46120747613285,
+        "freeMemoryBytes": 650924032
+      },
+      "sampleCount": 40,
+      "appCpuMean": 16.53614742643312,
+      "appCpuMax": 28.53598014888338,
+      "threadsConnectedMax": 22,
+      "threadsRunningMax": 4,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.016375807
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 400,
+      "startKst": "2026-12-04T22:51:48.975000+09:00",
+      "throughputRps": 396.5327737809753,
+      "sentRps": 396.85,
+      "p95Ms": 19,
+      "p99Ms": 121,
+      "totals": {
+        "sent": 15874,
+        "success": 15874,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 127
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 0.7937003937253921,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 46.94537120303757,
+        "hostCpuPercent": 18.146090256132265,
+        "freeMemoryBytes": 662749184
+      },
+      "sampleCount": 40,
+      "appCpuMean": 33.90109134443998,
+      "appCpuMax": 43.02059496567505,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 4,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.024231935
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 600,
+      "startKst": "2026-12-04T22:52:34.704000+09:00",
+      "throughputRps": 589.5583935221053,
+      "sentRps": 589.75,
+      "p95Ms": 21,
+      "p99Ms": 72,
+      "totals": {
+        "sent": 23590,
+        "success": 23590,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 410
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 1.7083333333333333,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 61.73463874240872,
+        "hostCpuPercent": 22.454791399686748,
+        "freeMemoryBytes": 655773696
+      },
+      "sampleCount": 40,
+      "appCpuMean": 38.87254153295218,
+      "appCpuMax": 49.195402298850574,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 27,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.019759103
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 800,
+      "startKst": "2026-12-04T22:53:20.181000+09:00",
+      "throughputRps": 764.7612676230827,
+      "sentRps": 771.65,
+      "p95Ms": 32,
+      "p99Ms": 154,
+      "totals": {
+        "sent": 30866,
+        "success": 30865,
+        "failure": 1,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 1,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 1137
+      },
+      "errorPercent": 0.0032398107950495692,
+      "droppedPercent": 3.5527919257569605,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 73.51322133848709,
+        "hostCpuPercent": 35.33359143115241,
+        "freeMemoryBytes": 657399808
+      },
+      "sampleCount": 40,
+      "appCpuMean": 42.550670012553375,
+      "appCpuMax": 54.278728606356964,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 8,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.020348927
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 1000,
+      "startKst": "2026-12-04T22:54:07.748000+09:00",
+      "throughputRps": 856.6968856921656,
+      "sentRps": 857.575,
+      "p95Ms": 47,
+      "p99Ms": 106,
+      "totals": {
+        "sent": 34303,
+        "success": 34303,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 5714
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 14.278931454131994,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 79.69502509927325,
+        "hostCpuPercent": 37.20253833950291,
+        "freeMemoryBytes": 642478080
+      },
+      "sampleCount": 40,
+      "appCpuMean": 46.68527865717944,
+      "appCpuMax": 56.294536817102134,
+      "threadsConnectedMax": 44,
+      "threadsRunningMax": 8,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.019415039
+    },
+    {
+      "phase": "optimized",
+      "targetRps": 1200,
+      "startKst": "2026-12-04T22:54:55.258000+09:00",
+      "throughputRps": 841.9816623778948,
+      "sentRps": 842.55,
+      "p95Ms": 265,
+      "p99Ms": 359,
+      "totals": {
+        "sent": 33702,
+        "success": 33702,
+        "failure": 0,
+        "byType": {
+          "network": 0,
+          "timeout": 0,
+          "server": 0,
+          "client": 0
+        },
+        "slow": 0,
+        "dropped": 14297
+      },
+      "errorPercent": 0.0,
+      "droppedPercent": 29.786037209108525,
+      "generator": {
+        "nodeVersion": "v22.23.5",
+        "processCpuPercent": 82.48877507682315,
+        "hostCpuPercent": 38.974970202622174,
+        "freeMemoryBytes": 647966720
+      },
+      "sampleCount": 40,
+      "appCpuMean": 46.705052938312235,
+      "appCpuMax": 65.13317191283294,
+      "threadsConnectedMax": 45,
+      "threadsRunningMax": 11,
+      "maxUsedConnections": 45,
+      "eventLoopP99MaxSeconds": 0.029343743
+    }
+  ],
+  "inflections": {
+    "baseline": {
+      "observed": true,
+      "row": {
+        "phase": "baseline",
+        "targetRps": 800,
+        "startKst": "2026-12-04T22:42:34.299000+09:00",
+        "throughputRps": 665.9299596709882,
+        "sentRps": 730.675,
+        "p95Ms": 4553,
+        "p99Ms": 4656,
+        "totals": {
+          "sent": 29227,
+          "success": 29227,
+          "failure": 0,
+          "byType": {
+            "network": 0,
+            "timeout": 0,
+            "server": 0,
+            "client": 0
+          },
+          "slow": 11210,
+          "dropped": 2787
+        },
+        "errorPercent": 0.0,
+        "droppedPercent": 8.705566314737302,
+        "generator": {
+          "nodeVersion": "v22.23.5",
+          "processCpuPercent": 82.9251589236483,
+          "hostCpuPercent": 37.12858926342072,
+          "freeMemoryBytes": 578158592
+        },
+        "sampleCount": 40,
+        "appCpuMean": 52.21438432053788,
+        "appCpuMax": 59.36739659367396,
+        "threadsConnectedMax": 24,
+        "threadsRunningMax": 7,
+        "maxUsedConnections": 25,
+        "eventLoopP99MaxSeconds": 0.023363583
+      },
+      "absoluteServerCapacityProven": false,
+      "reason": "관측 경계: p99≥1초 또는 성공 처리량<목표90%. 미전송·발생기 CPU의 영향을 분리해 해석한다."
+    },
+    "pool": {
+      "observed": true,
+      "row": {
+        "phase": "pool",
+        "targetRps": 800,
+        "startKst": "2026-12-04T22:47:46.757000+09:00",
+        "throughputRps": 708.0508890853719,
+        "sentRps": 720.725,
+        "p95Ms": 1499,
+        "p99Ms": 1578,
+        "totals": {
+          "sent": 28829,
+          "success": 28829,
+          "failure": 0,
+          "byType": {
+            "network": 0,
+            "timeout": 0,
+            "server": 0,
+            "client": 0
+          },
+          "slow": 11558,
+          "dropped": 3170
+        },
+        "errorPercent": 0.0,
+        "droppedPercent": 9.906559579986874,
+        "generator": {
+          "nodeVersion": "v22.23.5",
+          "processCpuPercent": 87.36018518518517,
+          "hostCpuPercent": 42.924408246373126,
+          "freeMemoryBytes": 612356096
+        },
+        "sampleCount": 40,
+        "appCpuMean": 53.1842816495844,
+        "appCpuMax": 63.366336633663366,
+        "threadsConnectedMax": 44,
+        "threadsRunningMax": 10,
+        "maxUsedConnections": 45,
+        "eventLoopP99MaxSeconds": 0.030343167
+      },
+      "absoluteServerCapacityProven": false,
+      "reason": "관측 경계: p99≥1초 또는 성공 처리량<목표90%. 미전송·발생기 CPU의 영향을 분리해 해석한다."
+    },
+    "optimized": {
+      "observed": true,
+      "row": {
+        "phase": "optimized",
+        "targetRps": 1000,
+        "startKst": "2026-12-04T22:54:07.748000+09:00",
+        "throughputRps": 856.6968856921656,
+        "sentRps": 857.575,
+        "p95Ms": 47,
+        "p99Ms": 106,
+        "totals": {
+          "sent": 34303,
+          "success": 34303,
+          "failure": 0,
+          "byType": {
+            "network": 0,
+            "timeout": 0,
+            "server": 0,
+            "client": 0
+          },
+          "slow": 0,
+          "dropped": 5714
+        },
+        "errorPercent": 0.0,
+        "droppedPercent": 14.278931454131994,
+        "generator": {
+          "nodeVersion": "v22.23.5",
+          "processCpuPercent": 79.69502509927325,
+          "hostCpuPercent": 37.20253833950291,
+          "freeMemoryBytes": 642478080
+        },
+        "sampleCount": 40,
+        "appCpuMean": 46.68527865717944,
+        "appCpuMax": 56.294536817102134,
+        "threadsConnectedMax": 44,
+        "threadsRunningMax": 8,
+        "maxUsedConnections": 45,
+        "eventLoopP99MaxSeconds": 0.019415039
+      },
+      "absoluteServerCapacityProven": false,
+      "reason": "관측 경계: p99≥1초 또는 성공 처리량<목표90%. 미전송·발생기 CPU의 영향을 분리해 해석한다."
+    }
+  }
+}

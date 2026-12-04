@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-04T14:37:48.495893+00:00",
+  "backendTestsPassed": 84,
+  "infraConfigTestsPassed": 6,
+  "realMysqlContractAndRollbackPassed": true,
+  "sqlStatements": {
+    "before": 9,
+    "after": 6
+  },
+  "matchedBenchmarkStages": 17,
+  "cpu": {
+    "requests": 18000,
+    "failure": 0,
+    "dropped": 0,
+    "p99Ms": 40,
+    "alarmDrivenHealthyThree": true
+  },
+  "memory": {
+    "requests": 18000,
+    "failure": 0,
+    "dropped": 0,
+    "p99Ms": 39,
+    "alarmDrivenHealthyThree": true
+  },
+  "postKeepAliveCheck": {
+    "requests": 30254,
+    "failure": 0,
+    "dropped": 1746
+  },
+  "ownedExecutionResourcesRemoved": true,
+  "freePlanMaintained": true,
+  "secretValueScanPassed": true,
+  "screenshotCount": 17,
+  "originalNotionModified": false,
+  "umcSubmitted": false,
+  "limitations": [
+    "Single sequential benchmark; generator drops prevent absolute server capacity claims.",
+    "Original ALB502 retained; TCP root cause not conclusively proven.",
+    "CloudWatch historical metrics remain under AWS retention."
+  ]
+}

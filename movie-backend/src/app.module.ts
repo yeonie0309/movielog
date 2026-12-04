@@ -18,6 +18,7 @@ import { AuthGuard } from "./auth/auth.guard";
 import { AuthController } from "./controller/auth.controller";
 import { AuthService } from "./service/auth.service";
 import { HealthController } from "./controller/health.controller";
+import { databasePoolOptions } from "./database-options";
 
 @Module({
   imports: [
@@ -40,6 +41,7 @@ import { HealthController } from "./controller/health.controller";
         synchronize: false,
         charset: "utf8mb4",
         timezone: "Z",
+        extra: databasePoolOptions(config),
       }),
     }),
     TypeOrmModule.forFeature([Member, Rating, Favorite]),

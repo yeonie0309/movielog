@@ -6,6 +6,13 @@ import { DataSource } from "typeorm";
 export class HealthController {
   constructor(private readonly dataSource: DataSource) {}
 
+  // Process liveness is independent of database pool availability.
+  // /health remains dependency readiness for the existing ALB contract.
+  @Get("live")
+  live() {
+    return { status: "ok", version: process.env.APP_VERSION ?? "development" };
+  }
+
   @Get()
   async check() {
     let timer: ReturnType<typeof setTimeout> | undefined;

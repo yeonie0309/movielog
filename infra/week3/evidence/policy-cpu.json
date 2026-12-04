@@ -1,0 +1,9 @@
+{
+  "PolicyARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:scalingPolicy:85742cfc-6961-4cd7-8d5f-d2fca390bfad:autoScalingGroupName/movielog-infra3-asg:policyName/movielog-infra3-cpu",
+  "Alarms": [
+    {
+      "AlarmName": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f",
+      "AlarmARN": "arn:aws:cloudwatch:ap-southeast-2:189923011699:alarm:TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+SSM command 5dfc5393-a338-4e08-8b67-375200c74e1a on i-086d61a3ea53a79c1
+v22.23.5
+Official engine installed; no credentials copied.

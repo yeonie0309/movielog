@@ -1,0 +1,11 @@
+SSM command 89940ccd-e304-48ba-9ae1-91e85c834972 on i-06d36a3f5dce78287
+Traceback (most recent call last):
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 160, in <module>
+    'cleanup-start': cleanup_start, 'cleanup-finish': cleanup_finish}
+    ^^^^^^^
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 137, in init_db
+    lab.state['baseline']=g['Instances'][0]['InstanceId'];lab.save()
+    ^^^^^^^^^^^^^
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 617, in init_db
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 439, in remote
+RuntimeError: SSM command failed: Failed; inspect command 89940ccd-e304-48ba-9ae1-91e85c834972

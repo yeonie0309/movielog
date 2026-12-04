@@ -1,0 +1,8 @@
+SSM command 3a5b4423-febe-4f39-a943-600df5b6eca6 on i-050b9b30fb5a583ea
+
+SSM command 47ef454a-670b-4bcc-b05b-45d1926247e2 on i-07540926b94e534f8
+
+SSM command 0d56f47d-0f6b-45cf-9aee-e5a0b74280c7 on i-0e4b8aeaa64a560e0
+
+{"at": "2026-12-04T14:15:28.100141+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": []}
+Two healthy targets restored; CPU policy removed.

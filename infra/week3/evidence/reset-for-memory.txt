@@ -1,0 +1,27 @@
+SSM command 7cb18cda-a332-4cf4-86c6-60c32412ae15 on i-050b9b30fb5a583ea
+
+SSM command 4fa1b196-5095-415d-b5cf-3517c07b0bcb on i-07540926b94e534f8
+
+SSM command 3adc9471-731a-45f7-af02-51a73fbcb09e on i-0e4b8aeaa64a560e0
+
+Traceback (most recent call last):
+  File "/Users/yeonie/UMC11/movielog/infra/week3/reset-for-memory.py", line 7, in <module>
+    exp.aws('autoscaling','delete-scaling-policy',{'AutoScalingGroupName':s['asg'],'PolicyName':exp.lab.PREFIX+'-cpu'})
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 61, in aws
+    return raw_aws(service, operation, data, **kwargs)
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 50, in aws
+    p.pop('IpRanges', None)
+    ~~~~~^^^^^^^^^^^^^^^^^^
+RuntimeError: autoscaling delete-scaling-policy: aws: [ERROR]: An error occurred (ParamValidation): argument operation: Found invalid choice 'delete-scaling-policy'
+
+Maybe you meant:
+
+  * put-scaling-policy
+
+usage: aws [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
+
+  aws help
+  aws <command> help
+  aws <command> <subcommand> help

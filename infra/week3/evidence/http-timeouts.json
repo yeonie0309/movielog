@@ -1,0 +1,15 @@
+{
+  "actualAlbAttributes": [
+    {
+      "Key": "idle_timeout.timeout_seconds",
+      "Value": "60"
+    },
+    {
+      "Key": "client_keep_alive.seconds",
+      "Value": "3600"
+    }
+  ],
+  "finalConfiguredServerKeepAliveMs": 65000,
+  "finalConfiguredHeadersTimeoutMs": 66000,
+  "evidence": "final image + backend-tests-final.txt actual idle connection reuse check; root TCP cause not conclusively established"
+}

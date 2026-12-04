@@ -1,0 +1,38 @@
+{
+  "MetricDataResults": [
+    {
+      "Id": "elb5xx",
+      "Label": "HTTPCode_ELB_5XX_Count",
+      "Timestamps": [
+        "2026-12-04T22:54:00+09:00",
+        "2026-12-04T22:49:00+09:00"
+      ],
+      "Values": [
+        1.0,
+        1.0
+      ],
+      "StatusCode": "Complete"
+    },
+    {
+      "Id": "elb502",
+      "Label": "HTTPCode_ELB_502_Count",
+      "Timestamps": [
+        "2026-12-04T22:54:00+09:00",
+        "2026-12-04T22:49:00+09:00"
+      ],
+      "Values": [
+        1.0,
+        1.0
+      ],
+      "StatusCode": "Complete"
+    },
+    {
+      "Id": "target5xx",
+      "Label": "HTTPCode_Target_5XX_Count",
+      "Timestamps": [],
+      "Values": [],
+      "StatusCode": "Complete"
+    }
+  ],
+  "Messages": []
+}

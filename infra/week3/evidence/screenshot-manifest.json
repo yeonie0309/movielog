@@ -1,0 +1,104 @@
+[
+  {
+    "file": "01-asg-two-healthy.jpg",
+    "sha256": "720965cd314f2126bbe887559b16f5a27cd4adced4b90df9a5d1ad78d80509b5",
+    "bytes": 84968,
+    "savedAt": "2026-12-04T13:42:42.266633+00:00"
+  },
+  {
+    "file": "02-health-warmup.jpg",
+    "sha256": "fd6b58bf388a1329d023c45aea79c9455c63172e5fd8ddaa4b329520336e63e8",
+    "bytes": 120207,
+    "savedAt": "2026-12-04T13:45:13.986651+00:00"
+  },
+  {
+    "file": "03-baseline-results.jpg",
+    "sha256": "022312bb77f3b78fd52512b70766f9e2cea7479b8fb49838db54fa7a444de911",
+    "bytes": 96153,
+    "savedAt": "2026-12-04T14:37:04.028637+00:00"
+  },
+  {
+    "file": "04-pool-results.jpg",
+    "sha256": "02d539813b201dbf050880d65d68ebb07de32c4238f6a7d1dae79524a4dfad56",
+    "bytes": 82375,
+    "savedAt": "2026-12-04T14:11:16.660810+00:00"
+  },
+  {
+    "file": "05-optimized-results.jpg",
+    "sha256": "07344ea38f5cabd9f681695251f2b4b1199fc1d74443d85e7219965bb8d6c7df",
+    "bytes": 84644,
+    "savedAt": "2026-12-04T14:11:16.805087+00:00"
+  },
+  {
+    "file": "06-sql-contract-viewer.jpg",
+    "sha256": "5785ca821a2d71c0666f629b368a5d89bbc06a381e61f3421010fae34c7cf9a8",
+    "bytes": 97377,
+    "savedAt": "2026-12-04T14:11:26.072756+00:00"
+  },
+  {
+    "file": "07-cpu-policy-console.jpg",
+    "sha256": "b7d63372cb98d35e0eb09f1f3c3d2663aef0e5b9726c85229faf0c8945232173",
+    "bytes": 126514,
+    "savedAt": "2026-12-04T14:04:37.265658+00:00"
+  },
+  {
+    "file": "08-cpu-alarm-console.jpg",
+    "sha256": "9896d5874e6796ca886ba6de44d239b460744687d970e24576a3171b47a0da3d",
+    "bytes": 137377,
+    "savedAt": "2026-12-04T14:07:42.035401+00:00"
+  },
+  {
+    "file": "09-cpu-three-healthy-console.jpg",
+    "sha256": "5fa410243ac6470a1e67ad227d033c77066e44c48bbec6cca0e61719f8a02fa6",
+    "bytes": 82788,
+    "savedAt": "2026-12-04T14:09:45.517363+00:00"
+  },
+  {
+    "file": "10-cpu-result-viewer.jpg",
+    "sha256": "a27f762ee1bbe1d70bcc7d848fdbd3d2508d3966a4eb0bd501264198414133d8",
+    "bytes": 105817,
+    "savedAt": "2026-12-04T14:30:17.734533+00:00"
+  },
+  {
+    "file": "11-memory-policy-console.jpg",
+    "sha256": "2556d9bd4271cb43ccac640f315de81f5211adc4a4c16a4d1eecbafba7db7d66",
+    "bytes": 127464,
+    "savedAt": "2026-12-04T14:18:24.086073+00:00"
+  },
+  {
+    "file": "12-memory-alarm-console.jpg",
+    "sha256": "4a8077c022a98e1bac98723781c44976d1da885234e1e545bbe1d0aa8442dd88",
+    "bytes": 135142,
+    "savedAt": "2026-12-04T14:20:52.658427+00:00"
+  },
+  {
+    "file": "13-memory-three-healthy-console.jpg",
+    "sha256": "7e8298c6fe173b8cfc1cefefa9ca732aeb03412a81837aacd8810598a8dc6cb0",
+    "bytes": 82827,
+    "savedAt": "2026-12-04T14:23:09.722891+00:00"
+  },
+  {
+    "file": "14-memory-result-viewer.jpg",
+    "sha256": "e1f548d3011b2eeee5ed6eb029c4885d32d818371e6c8339e6647a1d1be1455d",
+    "bytes": 106995,
+    "savedAt": "2026-12-04T14:30:18.001290+00:00"
+  },
+  {
+    "file": "15-postmortem-viewer.jpg",
+    "sha256": "09f0d8ed879fd23f05ed0ead2bb601440ff4ffc0ca0f433aab2b5694857c9f2c",
+    "bytes": 160764,
+    "savedAt": "2026-12-04T14:28:30.235933+00:00"
+  },
+  {
+    "file": "16-tests-viewer.jpg",
+    "sha256": "62f723977caa008c1391d96dd5194d9e9abc1f0a7316d66bee5b601b60168530",
+    "bytes": 67160,
+    "savedAt": "2026-12-04T14:11:26.328133+00:00"
+  },
+  {
+    "file": "17-cleanup-viewer.jpg",
+    "sha256": "fb74e1f1536a3163cd960c12f1c2ce2747a6e44c00ffb8e08d220af13e4af8a5",
+    "bytes": 132924,
+    "savedAt": "2026-12-04T14:32:09.578943+00:00"
+  }
+]

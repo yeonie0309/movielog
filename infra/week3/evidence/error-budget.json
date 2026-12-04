@@ -1,0 +1,22 @@
+{
+  "scope": "Learning example at 30RPS; not proof of original400RPS SLO",
+  "targetSuccessRatio": 0.99,
+  "rows": [
+    {
+      "mode": "cpu",
+      "eligibleSlots": 18000,
+      "success": 18000,
+      "failurePlusDropped": 0,
+      "allowedBad": 180.0,
+      "budgetConsumedPercent": 0.0
+    },
+    {
+      "mode": "memory",
+      "eligibleSlots": 18000,
+      "success": 18000,
+      "failurePlusDropped": 0,
+      "allowedBad": 180.0,
+      "budgetConsumedPercent": 0.0
+    }
+  ]
+}
