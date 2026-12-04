@@ -1,7 +1,7 @@
 # 원본 Notion 작성 가이드 — Infra 3주차
 
 원본 경로: MakeUs → Infra → 레아의 워크북 → 3주차 본문(읽기 당시 제목 '새 페이지'). 다른 팀/공용 페이지에 작성하지 않는다. 노션·UMC 제출은 사용자 본인이 진행한다.
-PR: PR 생성 후 기입
+PR: https://github.com/yeonie0309/movielog/pull/25
 
 ## 1. 학습목표
 
@@ -108,7 +108,7 @@ CPU 불렛 아래: 07-cpu-policy-console.jpg → 08-cpu-alarm-console.jpg → 09
 6. 실패한 초기 실험과 복구 과정을 포스트모템으로 남기고, 실험 후 자원·임시 권한·비밀값을 정리했다. CloudWatch 과거 지표는 AWS 보존 정책에 따라 남으며 수집 서버·활성 알람 등 실행 자원과 구분한다.
 
 각 항목 바로 아래 대응 사진을 넣는다:1→01/02,2→03/04/05,3→06,4→16-tests-viewer.jpg,5→CPU/메모리 사진,6→17-cleanup-viewer.jpg.
-PR 링크: PR 생성 후 기입
+PR 링크: https://github.com/yeonie0309/movielog/pull/25
 
 ## 9. 제출·선택 공유
 

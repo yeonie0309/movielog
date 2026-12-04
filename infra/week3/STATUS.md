@@ -1,6 +1,8 @@
 # 완료 상태
 
-구현·실제 검증·AWS 정리 완료. PR 생성 준비를 마쳤다.
+구현·실제 검증·AWS 정리·푸시와 PR 생성 완료.
+
+- PR: https://github.com/yeonie0309/movielog/pull/25 (open).
 
 - branch: codex/infra-week-3, base: codex/infra-week-2 (311310a).
 - 원격 갱신 후에도 로컬 main은 origin/main보다9커밋 뒤처져 있었고 main은 수정하지 않았다. 기존 사용자 untracked 파일은 보존했다.

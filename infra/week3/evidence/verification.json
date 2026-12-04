@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T14:37:48.495893+00:00",
+  "checkedAt": "2026-12-04T18:40:05.334219+00:00",
   "backendTestsPassed": 84,
   "infraConfigTestsPassed": 6,
   "realMysqlContractAndRollbackPassed": true,
@@ -30,12 +30,15 @@
   "ownedExecutionResourcesRemoved": true,
   "freePlanMaintained": true,
   "secretValueScanPassed": true,
-  "screenshotCount": 17,
+  "screenshotCount": 18,
   "originalNotionModified": false,
   "umcSubmitted": false,
   "limitations": [
     "Single sequential benchmark; generator drops prevent absolute server capacity claims.",
     "Original ALB502 retained; TCP root cause not conclusively proven.",
     "CloudWatch historical metrics remain under AWS retention."
-  ]
+  ],
+  "pullRequestUrl": "https://github.com/yeonie0309/movielog/pull/25",
+  "pullRequestBase": "codex/infra-week-2",
+  "pullRequestHead": "codex/infra-week-3"
 }
