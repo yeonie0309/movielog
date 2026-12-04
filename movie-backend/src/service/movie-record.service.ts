@@ -7,7 +7,6 @@ import { CreateMovieRecordDto } from "../dto/create-movie-record.dto";
 import { MovieRecordResponseDto } from "../dto/movie-record-response.dto";
 import { RatingResponseDto } from "../dto/rating-response.dto";
 import { FavoriteResponseDto } from "../dto/favorite-response.dto";
-import { ApiException } from "../dto/api-response";
 
 @Injectable()
 export class MovieRecordService {
@@ -19,31 +18,12 @@ export class MovieRecordService {
   ): Promise<MovieRecordResponseDto> {
     return this.dataSource.transaction(async (manager) => {
       // Every read and write uses this transaction's manager and connection.
-      const members = manager.getRepository(Member);
       const ratings = manager.getRepository(Rating);
       const favorites = manager.getRepository(Favorite);
-      const member = await members.findOneBy({ memberId });
-      if (!member)
-        throw new ApiException(
-          404,
-          "MEMBER404_1",
-          "해당 회원을 찾을 수 없습니다.",
-        );
-      const where = { member: { memberId }, movieId: dto.movieId };
-      if (await ratings.exists({ where })) {
-        throw new ApiException(
-          409,
-          "RATING409_1",
-          "이미 이 영화에 평점을 남기셨습니다.",
-        );
-      }
-      if (dto.addToFavorites && (await favorites.exists({ where }))) {
-        throw new ApiException(
-          409,
-          "FAVORITE409_1",
-          "이미 이 영화를 즐겨찾기하셨습니다.",
-        );
-      }
+      // FK and UNIQUE constraints are authoritative, including concurrent requests.
+      // Use the transaction manager for both writes; a second-write error rolls back
+      // the first. HttpExceptionFilter maps MySQL 1452/1062 without exposing SQL.
+      const member = { memberId } as Member;
       const rating = await ratings.save(
         ratings.create({
           member,

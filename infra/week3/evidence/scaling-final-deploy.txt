@@ -1,0 +1,19 @@
+SSM command d99089ff-f2d1-4a1e-b454-6d158ac322c9 on i-050b9b30fb5a583ea
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+SSM command 806292f2-e9ad-48de-b013-41d34e5bcc4e on i-07540926b94e534f8
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+{"at": "2026-12-04T14:00:17.982434+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": []}

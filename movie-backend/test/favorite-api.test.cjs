@@ -29,11 +29,17 @@ const memberRepo = {
   findOneBy: async ({ memberId }) =>
     memberId === 1 || memberId === 2 ? { memberId } : null,
 };
+const constraint = (errno, key) => new QueryFailedError("test SQL", [], {
+  errno, sqlMessage: key ? `Duplicate entry for key '${key}'` : "Foreign key fails",
+});
 const favoriteRepo = {
   exists: async ({ where }) => favorites.some((row) => matches(row, where)),
   create: (value) => ({ ...value }),
   save: async (value) => {
     if (failFavorite) throw failFavorite;
+    if (![1, 2].includes(value.member.memberId)) throw constraint(1452);
+    if (favorites.some((row) => matches(row, { member: value.member, movieId: value.movieId })))
+      throw constraint(1062, "uk_favorite_member_movie");
     const row = { ...value, favoriteId: next++, createdAt: new Date() };
     favorites.push(row);
     return row;
@@ -54,6 +60,9 @@ const ratingRepo = {
   exists: async ({ where }) => ratings.some((row) => matches(row, where)),
   create: (value) => ({ ...value }),
   save: async (value) => {
+    if (![1, 2].includes(value.member.memberId)) throw constraint(1452);
+    if (ratings.some((row) => matches(row, { member: value.member, movieId: value.movieId })))
+      throw constraint(1062, "uk_rating_member_movie");
     const row = {
       ...value,
       ratingId: next++,
@@ -208,6 +217,15 @@ test("movie records commit both rows or rating only with favorite null", async (
   assert.equal(only.status, 201);
   assert.equal(only.body.result.favorite, null);
   assert.equal(only.body.result.rating.comment, null);
+});
+test("movie record FK rejection keeps the missing-member contract and stores nothing", async () => {
+  const response = await call("post", "/movie-records", 99).send({
+    movieId: 238, score: 5, addToFavorites: true,
+  });
+  assert.equal(response.status, 404);
+  assert.equal(response.body.code, "MEMBER404_1");
+  assert.equal(ratings.length, 0);
+  assert.equal(favorites.length, 0);
 });
 test("movie record validates score, comment, boolean and unexpected properties", async () => {
   const valid = { movieId: 238, score: 5, addToFavorites: true };

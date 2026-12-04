@@ -1,6 +1,8 @@
 # Miscellaneous
 .env
 /infra/week1/.local/
+/infra/week2/.local/
+/infra/week3/.local/
 .env.*
 !.env.example
 *.class

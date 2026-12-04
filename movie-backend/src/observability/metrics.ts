@@ -8,7 +8,7 @@ import {
 } from "prom-client";
 
 const installed = new WeakMap<INestApplication, Registry>();
-const excluded = new Set(["/metrics", "/health"]);
+const excluded = new Set(["/metrics", "/health", "/health/live"]);
 const methods = new Set([
   "GET",
   "POST",

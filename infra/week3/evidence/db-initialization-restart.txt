@@ -1,0 +1,11 @@
+SSM command 6419e553-b089-44f0-8fba-d68260330ea1 on i-050b9b30fb5a583ea
+Traceback (most recent call last):
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 166, in <module>
+    'cleanup-start': cleanup_start, 'cleanup-finish': cleanup_finish}
+    ^^^^^^^
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 143, in init_db
+    lab.state['baseline']=g['Instances'][0]['InstanceId'];lab.save()
+    ^^^^^^^^^^^^^
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 617, in init_db
+  File "/Users/yeonie/UMC11/movielog/infra/week3/cloud.py", line 439, in remote
+RuntimeError: SSM command failed: Cancelled; inspect command 6419e553-b089-44f0-8fba-d68260330ea1

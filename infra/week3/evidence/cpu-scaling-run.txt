@@ -1,0 +1,71 @@
+SSM command 0c413fd9-7f02-41e9-a479-88d06562eead on i-086d61a3ea53a79c1
+SSM command 4455108e-3222-4200-b1d8-768caba5d2ec on i-050b9b30fb5a583ea
+
+----------ERROR-------
+Running as unit: infra3-cpu.service
+
+SSM command fd7bb57c-24bb-4177-bad0-3546ffc5b50e on i-07540926b94e534f8
+
+----------ERROR-------
+Running as unit: infra3-cpu.service
+
+{"at": "2026-12-04T14:02:02.333083+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "INSUFFICIENT_DATA"}]}
+{"at": "2026-12-04T14:02:06.781403+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "INSUFFICIENT_DATA"}]}
+PROBE {"at":1796392931945,"totals":{"sent":450,"success":450,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:02:38.953931+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "INSUFFICIENT_DATA"}]}
+PROBE {"at":1796392961946,"totals":{"sent":1350,"success":1350,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:03:11.355151+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796392996946,"totals":{"sent":2400,"success":2400,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:03:43.978182+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393031947,"totals":{"sent":3450,"success":3450,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:04:18.339540+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393061948,"totals":{"sent":4350,"success":4350,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:04:50.685803+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393091949,"totals":{"sent":5250,"success":5250,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:05:22.470749+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393126950,"totals":{"sent":6300,"success":6300,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:05:57.249932+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393161954,"totals":{"sent":7350,"success":7350,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:06:29.595663+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393191956,"totals":{"sent":8251,"success":8251,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:07:01.421171+00:00", "desired": 3, "instances": 3, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393226957,"totals":{"sent":9301,"success":9301,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:07:33.619857+00:00", "desired": 3, "instances": 3, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393256959,"totals":{"sent":10200,"success":10200,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:08:05.373499+00:00", "desired": 3, "instances": 3, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393286960,"totals":{"sent":11101,"success":11101,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:08:37.506682+00:00", "desired": 3, "instances": 3, "healthy": 2, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393321962,"totals":{"sent":12151,"success":12151,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:09:09.982098+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393351963,"totals":{"sent":13050,"success":13050,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+SSM command c8b2e3ab-1296-47b7-a204-7b5f58ed1a6c on i-050b9b30fb5a583ea
+
+----------ERROR-------
+Failed to stop infra3-memory.service: Unit infra3-memory.service not loaded.
+
+SSM command d22ab607-9dc7-4828-b2ef-5ccf9088c192 on i-07540926b94e534f8
+
+----------ERROR-------
+Failed to stop infra3-memory.service: Unit infra3-memory.service not loaded.
+
+SSM command 91324ab7-99c5-477d-8aee-5ed7859a440d on i-0e4b8aeaa64a560e0
+
+----------ERROR-------
+Failed to stop infra3-cpu.service: Unit infra3-cpu.service not loaded.
+Failed to stop infra3-memory.service: Unit infra3-memory.service not loaded.
+
+Three healthy targets observed; controlled fault stopped.
+{"at": "2026-12-04T14:09:51.821472+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393396964,"totals":{"sent":14401,"success":14401,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:10:24.015977+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "ALARM"}]}
+PROBE {"at":1796393426964,"totals":{"sent":15301,"success":15301,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:10:56.189219+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393456965,"totals":{"sent":16201,"success":16201,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:11:27.983002+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393491966,"totals":{"sent":17251,"success":17251,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}
+{"at": "2026-12-04T14:11:59.707508+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}
+PROBE {"at":1796393516964,"totals":{"sent":18000,"success":18000,"failure":0,"byType":{"network":0,"timeout":0,"server":0,"client":0},"slow":0,"dropped":0},"outages":[]}FINISHED
+
+Redacted VPC result saved: 30 cpu
+{'cpu': 34, 'memory': 35, 'dbconnections': 38, 'dbcpu': 38}
+{"at": "2026-12-04T14:12:14.019197+00:00", "desired": 3, "instances": 3, "healthy": 3, "alarms": [{"name": "TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f", "state": "OK"}]}

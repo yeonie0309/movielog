@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>실제 확장 검증</title><style>body{font:18px -apple-system,sans-serif;background:#f4f7fb;color:#12223b;margin:35px}section{display:none;background:white;padding:28px;border-radius:16px;margin:20px 0}section:target{display:block} table{border-collapse:collapse;width:100%;font-size:16px}td,th{padding:12px;border-bottom:1px solid #dde4ef;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}p{line-height:1.7}</style><h1>CPU·메모리 · 실제 확장과 요청 결과</h1><p>실제 AWS API·부하 원시 JSON의 증빙 뷰어입니다. AWS 콘솔 원본 화면과 구분합니다.</p><section id="cpu"><h2>CPU · CPU60%</h2><p>실제 AWS API·HTTP 원시 JSON 뷰어 · AWS 콘솔 원본 화면 아님</p><p>2026-12-04T23:01:56.943000+09:00 → 2026-12-04T23:11:56.959000+09:00</p><p>전송 18,000 / 성공 18,000 / 실패 0 / 미전송 0<br>p99 40ms · 정상3대 확인 True · 알람 기반 활동 1 · 지표 최대 80.06%</p><table><tr><th>시각(KST)</th><th>Desired</th><th>Instances</th><th>Healthy</th></tr><tr><td>2026-12-04T23:02:02.333083+09:00</td><td>2</td><td>2</td><td>2</td></tr><tr><td>2026-12-04T23:07:01.421171+09:00</td><td>3</td><td>3</td><td>2</td></tr><tr><td>2026-12-04T23:09:09.982098+09:00</td><td>3</td><td>3</td><td>3</td></tr><tr><td>2026-12-04T23:12:14.019197+09:00</td><td>3</td><td>3</td><td>3</td></tr></table><h3>실제 알람 기반 확장 활동</h3><pre>[
+  {
+    &quot;StatusCode&quot;: &quot;Successful&quot;,
+    &quot;Description&quot;: &quot;Launching a new EC2 instance: i-0e4b8aeaa64a560e0&quot;,
+    &quot;Cause&quot;: &quot;At 2026-12-04T14:06:52Z a monitor alarm TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f in state ALARM triggered policy movielog-infra3-cpu changing the desired capacity from 2 to 3.  At 2026-12-04T14:06:57Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.&quot;,
+    &quot;StartTime&quot;: &quot;2026-12-04T14:06:59.040000+00:00&quot;,
+    &quot;EndTime&quot;: &quot;2026-12-04T14:09:03+00:00&quot;
+  }
+]</pre></section><section id="memory"><h2>MEMORY · 메모리70%</h2><p>실제 AWS API·HTTP 원시 JSON 뷰어 · AWS 콘솔 원본 화면 아님</p><p>2026-12-04T23:15:46.072000+09:00 → 2026-12-04T23:25:46.082000+09:00</p><p>전송 18,000 / 성공 18,000 / 실패 0 / 미전송 0<br>p99 39ms · 정상3대 확인 True · 알람 기반 활동 1 · 지표 최대 72.08%</p><table><tr><th>시각(KST)</th><th>Desired</th><th>Instances</th><th>Healthy</th></tr><tr><td>2026-12-04T23:15:28.100141+09:00</td><td>2</td><td>2</td><td>2</td></tr><tr><td>2026-12-04T23:20:27.200526+09:00</td><td>3</td><td>3</td><td>2</td></tr><tr><td>2026-12-04T23:22:33.798147+09:00</td><td>3</td><td>3</td><td>3</td></tr><tr><td>2026-12-04T23:26:07.083573+09:00</td><td>3</td><td>3</td><td>3</td></tr></table><h3>실제 알람 기반 확장 활동</h3><pre>[
+  {
+    &quot;StatusCode&quot;: &quot;Successful&quot;,
+    &quot;Description&quot;: &quot;Launching a new EC2 instance: i-0ffa7d2e9e9ba8536&quot;,
+    &quot;Cause&quot;: &quot;At 2026-12-04T14:20:02Z a monitor alarm TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3 in state ALARM triggered policy movielog-infra3-memory changing the desired capacity from 2 to 3.  At 2026-12-04T14:20:10Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.&quot;,
+    &quot;StartTime&quot;: &quot;2026-12-04T14:20:11.960000+00:00&quot;,
+    &quot;EndTime&quot;: &quot;2026-12-04T14:22:16+00:00&quot;
+  }
+]</pre></section></html>

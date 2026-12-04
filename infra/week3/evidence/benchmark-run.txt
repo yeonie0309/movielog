@@ -1,0 +1,134 @@
+PHASE baseline
+SSM command 9cbac737-2bda-4b0f-bc0a-7c86dbd16529 on i-050b9b30fb5a583ea
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+SSM command 65b945a6-2f0d-4648-9a59-6342e151a375 on i-07540926b94e534f8
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+{"at": "2026-12-04T13:39:54.912635+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": []}
+SSM command 2c8d622b-fe12-44e3-b9d3-4042310fb802 on i-050b9b30fb5a583ea
+{
+  "at": "2026-12-04T13:40:01.589Z",
+  "version": "infra3-baseline",
+  "operationCount": {
+    "total": 9,
+    "statements": {
+      "START": 1,
+      "SELECT": 5,
+      "INSERT": 2,
+      "COMMIT": 1
+    },
+    "memberReads": 1,
+    "existenceReads": 2
+  },
+  "duplicate": {
+    "status": 409,
+    "code": "RATING409_1"
+  },
+  "secondWrite": {
+    "status": 409,
+    "code": "FAVORITE409_1"
+  },
+  "rolledBackRatingCount": 0,
+  "missing": {
+    "status": 404,
+    "code": "MEMBER404_1"
+  },
+  "maxConnections": 60,
+  "maxUsedConnections": 6,
+  "syntheticTestRowsRemoved": true
+}
+
+SSM command 8196b2d7-12f7-4c57-8ce7-af0ba8913be3 on i-050b9b30fb5a583ea
+
+SSM command 2f266a18-eee0-4d88-bf1d-1b1bb6099e3e on i-07540926b94e534f8
+
+{"commandId": "cfb54a20-2c67-4bb6-8c9f-8d71c656c31c", "summary": {"runId": "ab53b817-6f39-431d-a695-788a5808c299", "status": "finished", "startedAt": 1796391616814, "finishedAt": 1796391656841, "scenarioName": "Infra3 VPC 200RPS baseline", "totals": {"sent": 7992, "success": 7992, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 8}, "percentiles": {"p50": 17, "p95": 22, "p99": 39, "max": 134, "count": 7992}, "baseline": {"complete": true, "sampleCount": 1598, "failureRate": 0, "clientFailureRate": 0, "p95": 25}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 32.353906113373476, "hostCpuPercent": 10.002703433360372, "freeMemoryBytes": 655388672}}
+{"commandId": "6c50ed23-fa2c-4ec1-9bb1-357fe265f55f", "summary": {"runId": "71c3c43a-2ffc-4a62-9aae-598b0ed11501", "status": "finished", "startedAt": 1796391663379, "finishedAt": 1796391703412, "scenarioName": "Infra3 VPC 400RPS baseline", "totals": {"sent": 15916, "success": 15916, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 84}, "percentiles": {"p50": 16, "p95": 23, "p99": 44, "max": 95, "count": 15916}, "baseline": {"complete": true, "sampleCount": 3138, "failureRate": 0, "clientFailureRate": 0, "p95": 26}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 46.84650413408938, "hostCpuPercent": 16.664373193890192, "freeMemoryBytes": 656359424}}
+{"commandId": "3e791dc9-7cc3-4966-a050-9d8ae60be5f4", "summary": {"runId": "4811e266-a76c-4899-ae59-3989171e600c", "status": "finished", "startedAt": 1796391708985, "finishedAt": 1796391749008, "scenarioName": "Infra3 VPC 600RPS baseline", "totals": {"sent": 23492, "success": 23492, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 508}, "percentiles": {"p50": 19, "p95": 225, "p99": 514, "max": 610, "count": 23492}, "baseline": {"complete": true, "sampleCount": 4610, "failureRate": 0, "clientFailureRate": 0, "p95": 46}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 62.72978037628364, "hostCpuPercent": 24.51117318435754, "freeMemoryBytes": 651022336}}
+{"commandId": "37f4e29b-cf8c-4b0a-84cc-d1dd30089889", "summary": {"runId": "09d299a6-01c1-474e-8d5c-30634e3ce67c", "status": "finished", "startedAt": 1796391754299, "finishedAt": 1796391798188, "scenarioName": "Infra3 VPC 800RPS baseline", "totals": {"sent": 29227, "success": 29227, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 11210, "dropped": 2787}, "percentiles": {"p50": 216, "p95": 4553, "p99": 4656, "max": 4727, "count": 29227}, "baseline": {"complete": true, "sampleCount": 5716, "failureRate": 0, "clientFailureRate": 0, "p95": 591}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 82.9251589236483, "hostCpuPercent": 37.12858926342072, "freeMemoryBytes": 578158592}}
+{"commandId": "30254655-89b4-4b6c-9441-d5702ce6d836", "summary": {"runId": "7ae030c7-adf1-4a0c-9945-7bf53cf7c701", "status": "finished", "startedAt": 1796391805197, "finishedAt": 1796391850214, "scenarioName": "Infra3 VPC 1000RPS baseline", "totals": {"sent": 28058, "success": 20588, "failure": 7470, "byType": {"network": 0, "timeout": 7470, "server": 0, "client": 0}, "slow": 12658, "dropped": 11940}, "percentiles": {"p50": 1323, "p95": 4525, "p99": 4958, "max": 5002, "count": 20588}, "baseline": {"complete": true, "sampleCount": 5747, "failureRate": 0, "clientFailureRate": 0, "p95": 2653}, "downtimeMs": 279, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 100.0780127507386, "hostCpuPercent": 48.64357017028773, "freeMemoryBytes": 551911424}}
+No higher stage: observed HTTP/transport failure exceeds 5%.
+i-050b9b30fb5a583ea 131 non-secret samples saved
+i-07540926b94e534f8 131 non-secret samples saved
+{'cpu': 6, 'memory': 7, 'dbconnections': 10, 'dbcpu': 11}
+PHASE pool
+SSM command ac8cc00d-fad5-4daf-9a38-0f77483656c5 on i-050b9b30fb5a583ea
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+SSM command cb1076ca-12fc-4cfc-9f20-d282d8a271a4 on i-07540926b94e534f8
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+{"at": "2026-12-04T13:45:14.957255+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": []}
+SSM command eda235b4-22c9-457f-bb25-38510445b114 on i-050b9b30fb5a583ea
+
+SSM command cc7ead08-82f0-44ee-8716-fc23c2bab208 on i-07540926b94e534f8
+
+{"commandId": "681c5586-d0e4-4997-88f5-f8a424d32ed9", "summary": {"runId": "202fd140-c8a2-4d7d-af05-3db5e0a516c6", "status": "finished", "startedAt": 1796391926029, "finishedAt": 1796391966047, "scenarioName": "Infra3 VPC 200RPS pool", "totals": {"sent": 7988, "success": 7988, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 12}, "percentiles": {"p50": 16, "p95": 25, "p99": 322, "max": 628, "count": 7988}, "baseline": {"complete": true, "sampleCount": 1596, "failureRate": 0, "clientFailureRate": 0, "p95": 26}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 31.872077565095708, "hostCpuPercent": 10.436534586971124, "freeMemoryBytes": 649990144}}
+{"commandId": "1868e6b4-41d5-443f-bc99-3105ea573d52", "summary": {"runId": "4f5a5573-0117-4cea-b00f-f302265c4ebc", "status": "finished", "startedAt": 1796391972667, "finishedAt": 1796392012684, "scenarioName": "Infra3 VPC 400RPS pool", "totals": {"sent": 15912, "success": 15912, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 88}, "percentiles": {"p50": 16, "p95": 24, "p99": 79, "max": 245, "count": 15912}, "baseline": {"complete": true, "sampleCount": 3149, "failureRate": 0, "clientFailureRate": 0, "p95": 41}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 46.97722717844916, "hostCpuPercent": 15.708918881313483, "freeMemoryBytes": 651169792}}
+{"commandId": "08a234ea-8786-4147-bfb4-8c24d2ae69a6", "summary": {"runId": "424b7cff-8d7a-4bb5-8a47-459cf6cbf0e7", "status": "finished", "startedAt": 1796392019896, "finishedAt": 1796392059913, "scenarioName": "Infra3 VPC 600RPS pool", "totals": {"sent": 23461, "success": 23461, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 540}, "percentiles": {"p50": 17, "p95": 76, "p99": 202, "max": 469, "count": 23461}, "baseline": {"complete": true, "sampleCount": 4428, "failureRate": 0, "clientFailureRate": 0, "p95": 206}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 61.846795112077366, "hostCpuPercent": 24.34540389972145, "freeMemoryBytes": 638095360}}
+{"commandId": "83e3ace9-25c5-4af8-a6c9-bb9f43a569b6", "summary": {"runId": "628aa393-b7e0-4d2d-af87-cea6d5575827", "status": "finished", "startedAt": 1796392066757, "finishedAt": 1796392107473, "scenarioName": "Infra3 VPC 800RPS pool", "totals": {"sent": 28829, "success": 28829, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 11558, "dropped": 3170}, "percentiles": {"p50": 901, "p95": 1499, "p99": 1578, "max": 1614, "count": 28829}, "baseline": {"complete": true, "sampleCount": 5641, "failureRate": 0, "clientFailureRate": 0, "p95": 1118}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 87.36018518518517, "hostCpuPercent": 42.924408246373126, "freeMemoryBytes": 612356096}}
+{"commandId": "c19ffa49-bf28-424c-baac-9cc929184ce1", "summary": {"runId": "9ecb02d7-715f-4426-8697-4ea97810218c", "status": "finished", "startedAt": 1796392114728, "finishedAt": 1796392158493, "scenarioName": "Infra3 VPC 1000RPS pool", "totals": {"sent": 29493, "success": 29421, "failure": 72, "byType": {"network": 0, "timeout": 72, "server": 0, "client": 0}, "slow": 25889, "dropped": 10543}, "percentiles": {"p50": 1982, "p95": 4843, "p99": 4936, "max": 5014, "count": 29421}, "baseline": {"complete": true, "sampleCount": 5629, "failureRate": 0, "clientFailureRate": 0, "p95": 1741}, "downtimeMs": 4, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 95.96290643208042, "hostCpuPercent": 46.44657863145258, "freeMemoryBytes": 526934016}}
+{"commandId": "5646bdb6-5231-46fd-a12c-bbbb56122ffc", "summary": {"runId": "9ffecf38-8ed3-484d-9b04-b69808689849", "status": "finished", "startedAt": 1796392163039, "finishedAt": 1796392206427, "scenarioName": "Infra3 VPC 1200RPS pool", "totals": {"sent": 29875, "success": 28355, "failure": 1520, "byType": {"network": 0, "timeout": 1519, "server": 1, "client": 0}, "slow": 9921, "dropped": 18124}, "percentiles": {"p50": 705, "p95": 4584, "p99": 4760, "max": 4997, "count": 28356}, "baseline": {"complete": true, "sampleCount": 6057, "failureRate": 0.0001650982334489021, "clientFailureRate": 0, "p95": 743}, "downtimeMs": 25, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 94.63702406195262, "hostCpuPercent": 46.25948680881822, "freeMemoryBytes": 562167808}}
+No higher stage: observed HTTP/transport failure exceeds 5%.
+i-050b9b30fb5a583ea 143 non-secret samples saved
+i-07540926b94e534f8 143 non-secret samples saved
+{'cpu': 12, 'memory': 13, 'dbconnections': 16, 'dbcpu': 16}
+PHASE optimized
+SSM command 9b0cf296-3a86-47b5-8e0e-e69695ab3837 on i-050b9b30fb5a583ea
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+SSM command ba7f2313-2776-49c0-b4f4-e377e70c886a on i-07540926b94e534f8
+Container readiness passed
+
+----------ERROR-------
+WARNING! Your password will be stored unencrypted in /root/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+
+{"at": "2026-12-04T13:50:50.899268+00:00", "desired": 2, "instances": 2, "healthy": 2, "alarms": []}
+SSM command 226f614a-c845-486b-9a64-b1c2a611e2e8 on i-050b9b30fb5a583ea
+
+SSM command 8ac71f8a-b444-41d6-a197-5d77600e634c on i-07540926b94e534f8
+
+{"commandId": "659681f5-7f8f-40be-b917-828f8f3894d6", "summary": {"runId": "edd09ca9-8766-47c5-9d82-dbf6e9e13fd7", "status": "finished", "startedAt": 1796392262374, "finishedAt": 1796392302384, "scenarioName": "Infra3 VPC 200RPS optimized", "totals": {"sent": 7989, "success": 7989, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 11}, "percentiles": {"p50": 12, "p95": 17, "p99": 33, "max": 117, "count": 7989}, "baseline": {"complete": true, "sampleCount": 1598, "failureRate": 0, "clientFailureRate": 0, "p95": 20}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 31.985456135966007, "hostCpuPercent": 10.46120747613285, "freeMemoryBytes": 650924032}}
+{"commandId": "17e66652-ccab-4af4-9e27-c7dfa875e0d5", "summary": {"runId": "c8a92eb4-5d2c-4c1f-886a-385e7ea8179d", "status": "finished", "startedAt": 1796392308975, "finishedAt": 1796392349007, "scenarioName": "Infra3 VPC 400RPS optimized", "totals": {"sent": 15874, "success": 15874, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 127}, "percentiles": {"p50": 12, "p95": 19, "p99": 121, "max": 403, "count": 15874}, "baseline": {"complete": true, "sampleCount": 3162, "failureRate": 0, "clientFailureRate": 0, "p95": 16}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 46.94537120303757, "hostCpuPercent": 18.146090256132265, "freeMemoryBytes": 662749184}}
+{"commandId": "10f8af51-f937-4a5d-98bf-9fbb9ecca75a", "summary": {"runId": "4bc9cbdd-ec33-4bb5-acc0-af3efbc83ee5", "status": "finished", "startedAt": 1796392354704, "finishedAt": 1796392394717, "scenarioName": "Infra3 VPC 600RPS optimized", "totals": {"sent": 23590, "success": 23590, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 410}, "percentiles": {"p50": 12, "p95": 21, "p99": 72, "max": 247, "count": 23590}, "baseline": {"complete": true, "sampleCount": 4616, "failureRate": 0, "clientFailureRate": 0, "p95": 18}, "downtimeMs": 0, "warnings": []}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 61.73463874240872, "hostCpuPercent": 22.454791399686748, "freeMemoryBytes": 655773696}}
+{"commandId": "471d0b30-53d3-446e-abf9-313dffbc9ee3", "summary": {"runId": "abf208b1-dcec-4d90-adb5-262b070d7fc6", "status": "finished", "startedAt": 1796392400181, "finishedAt": 1796392440540, "scenarioName": "Infra3 VPC 800RPS optimized", "totals": {"sent": 30866, "success": 30865, "failure": 1, "byType": {"network": 0, "timeout": 0, "server": 1, "client": 0}, "slow": 0, "dropped": 1137}, "percentiles": {"p50": 13, "p95": 32, "p99": 154, "max": 516, "count": 30866}, "baseline": {"complete": true, "sampleCount": 5887, "failureRate": 0, "clientFailureRate": 0, "p95": 104}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 73.51322133848709, "hostCpuPercent": 35.33359143115241, "freeMemoryBytes": 657399808}}
+{"commandId": "a6c0f614-aeb2-4e07-9651-fd01a7f3469c", "summary": {"runId": "8ff20177-cf89-4a56-9b5e-0c8f7deb54ee", "status": "finished", "startedAt": 1796392447748, "finishedAt": 1796392487789, "scenarioName": "Infra3 VPC 1000RPS optimized", "totals": {"sent": 34303, "success": 34303, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 5714}, "percentiles": {"p50": 14, "p95": 47, "p99": 106, "max": 212, "count": 34303}, "baseline": {"complete": true, "sampleCount": 6266, "failureRate": 0, "clientFailureRate": 0, "p95": 24}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 79.69502509927325, "hostCpuPercent": 37.20253833950291, "freeMemoryBytes": 642478080}}
+{"commandId": "a56d215f-4a1e-4477-aa18-c382335e0a95", "summary": {"runId": "51f4996e-bba9-42f3-9c36-20f8984b1e2a", "status": "finished", "startedAt": 1796392495258, "finishedAt": 1796392535285, "scenarioName": "Infra3 VPC 1200RPS optimized", "totals": {"sent": 33702, "success": 33702, "failure": 0, "byType": {"network": 0, "timeout": 0, "server": 0, "client": 0}, "slow": 0, "dropped": 14297}, "percentiles": {"p50": 14, "p95": 265, "p99": 359, "max": 564, "count": 33702}, "baseline": {"complete": true, "sampleCount": 5840, "failureRate": 0, "clientFailureRate": 0, "p95": 359}, "downtimeMs": 0, "warnings": ["dropped"]}, "generator": {"nodeVersion": "v22.23.5", "processCpuPercent": 82.48877507682315, "hostCpuPercent": 38.974970202622174, "freeMemoryBytes": 647966720}}
+i-050b9b30fb5a583ea 142 non-secret samples saved
+i-07540926b94e534f8 142 non-secret samples saved
+{'cpu': 17, 'memory': 18, 'dbconnections': 21, 'dbcpu': 22}
+MATCHED_COMPARISON_COMPLETE

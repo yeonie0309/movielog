@@ -1,0 +1,772 @@
+{
+  "scenario": {
+    "name": "Infra3 VPC 400RPS pool",
+    "target": {
+      "url": "http://internal-movielog-infra3-alb-1023906309.ap-southeast-2.elb.amazonaws.com/movie-records",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "[REDACTED]"
+      },
+      "body": "{\"movieId\": {{counter}}, \"score\": 5, \"comment\": \"lab\", \"addToFavorites\": true}",
+      "timeoutMs": 5000
+    },
+    "success": {
+      "statusCodes": [
+        201
+      ]
+    },
+    "load": {
+      "rps": 400,
+      "durationSec": 40
+    },
+    "analysis": {
+      "slowThresholdMs": 1000,
+      "baselineSec": 8,
+      "minConsecutiveFailures": 3
+    }
+  },
+  "summary": {
+    "runId": "4f5a5573-0117-4cea-b00f-f302265c4ebc",
+    "status": "finished",
+    "startedAt": 1796391972667,
+    "finishedAt": 1796392012684,
+    "scenarioName": "Infra3 VPC 400RPS pool",
+    "totals": {
+      "sent": 15912,
+      "success": 15912,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "dropped": 88
+    },
+    "percentiles": {
+      "p50": 16,
+      "p95": 24,
+      "p99": 79,
+      "max": 245,
+      "count": 15912
+    },
+    "baseline": {
+      "complete": true,
+      "sampleCount": 3149,
+      "failureRate": 0,
+      "clientFailureRate": 0,
+      "p95": 41
+    },
+    "outages": [],
+    "downtimeMs": 0,
+    "warnings": []
+  },
+  "buckets": [
+    {
+      "tsSec": 1796391972,
+      "sent": 116,
+      "success": 116,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 35,
+      "p99": 42,
+      "maxMs": 44
+    },
+    {
+      "tsSec": 1796391973,
+      "sent": 396,
+      "success": 396,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 22,
+      "p99": 34,
+      "maxMs": 37
+    },
+    {
+      "tsSec": 1796391974,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 21,
+      "p99": 31,
+      "maxMs": 36
+    },
+    {
+      "tsSec": 1796391975,
+      "sent": 393,
+      "success": 393,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 25,
+      "p99": 38,
+      "maxMs": 42
+    },
+    {
+      "tsSec": 1796391976,
+      "sent": 395,
+      "success": 395,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 19,
+      "p95": 149,
+      "p99": 195,
+      "maxMs": 211
+    },
+    {
+      "tsSec": 1796391977,
+      "sent": 395,
+      "success": 395,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 23,
+      "p99": 37,
+      "maxMs": 55
+    },
+    {
+      "tsSec": 1796391978,
+      "sent": 398,
+      "success": 398,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 39,
+      "p99": 54,
+      "maxMs": 70
+    },
+    {
+      "tsSec": 1796391979,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 28,
+      "maxMs": 38
+    },
+    {
+      "tsSec": 1796391980,
+      "sent": 389,
+      "success": 389,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 23,
+      "p99": 26,
+      "maxMs": 31
+    },
+    {
+      "tsSec": 1796391981,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 20,
+      "maxMs": 24
+    },
+    {
+      "tsSec": 1796391982,
+      "sent": 397,
+      "success": 397,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 23,
+      "maxMs": 25
+    },
+    {
+      "tsSec": 1796391983,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 24,
+      "maxMs": 35
+    },
+    {
+      "tsSec": 1796391984,
+      "sent": 394,
+      "success": 394,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 21,
+      "maxMs": 30
+    },
+    {
+      "tsSec": 1796391985,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 19,
+      "p99": 22,
+      "maxMs": 29
+    },
+    {
+      "tsSec": 1796391986,
+      "sent": 397,
+      "success": 397,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 21,
+      "maxMs": 25
+    },
+    {
+      "tsSec": 1796391987,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 20,
+      "maxMs": 21
+    },
+    {
+      "tsSec": 1796391988,
+      "sent": 395,
+      "success": 395,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 25,
+      "maxMs": 30
+    },
+    {
+      "tsSec": 1796391989,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 20,
+      "p99": 35,
+      "maxMs": 223
+    },
+    {
+      "tsSec": 1796391990,
+      "sent": 398,
+      "success": 398,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 162,
+      "p99": 221,
+      "maxMs": 245
+    },
+    {
+      "tsSec": 1796391991,
+      "sent": 401,
+      "success": 401,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 19,
+      "p99": 23,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796391992,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 22,
+      "maxMs": 26
+    },
+    {
+      "tsSec": 1796391993,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 32,
+      "p99": 57,
+      "maxMs": 70
+    },
+    {
+      "tsSec": 1796391994,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 24,
+      "maxMs": 26
+    },
+    {
+      "tsSec": 1796391995,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 19,
+      "p99": 22,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796391996,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 24,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796391997,
+      "sent": 398,
+      "success": 398,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 25,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796391998,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 23,
+      "maxMs": 26
+    },
+    {
+      "tsSec": 1796391999,
+      "sent": 398,
+      "success": 398,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 20,
+      "p99": 30,
+      "maxMs": 37
+    },
+    {
+      "tsSec": 1796392000,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 14,
+      "p95": 19,
+      "p99": 21,
+      "maxMs": 26
+    },
+    {
+      "tsSec": 1796392001,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 24,
+      "maxMs": 29
+    },
+    {
+      "tsSec": 1796392002,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 23,
+      "p99": 25,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796392003,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 22,
+      "maxMs": 26
+    },
+    {
+      "tsSec": 1796392004,
+      "sent": 398,
+      "success": 398,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 27,
+      "maxMs": 63
+    },
+    {
+      "tsSec": 1796392005,
+      "sent": 395,
+      "success": 395,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 17,
+      "p95": 74,
+      "p99": 93,
+      "maxMs": 102
+    },
+    {
+      "tsSec": 1796392006,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 24,
+      "maxMs": 28
+    },
+    {
+      "tsSec": 1796392007,
+      "sent": 399,
+      "success": 399,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 19,
+      "p99": 21,
+      "maxMs": 24
+    },
+    {
+      "tsSec": 1796392008,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 31,
+      "p99": 38,
+      "maxMs": 40
+    },
+    {
+      "tsSec": 1796392009,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 18,
+      "p99": 21,
+      "maxMs": 27
+    },
+    {
+      "tsSec": 1796392010,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 19,
+      "p99": 22,
+      "maxMs": 29
+    },
+    {
+      "tsSec": 1796392011,
+      "sent": 400,
+      "success": 400,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 15,
+      "p95": 21,
+      "p99": 24,
+      "maxMs": 29
+    },
+    {
+      "tsSec": 1796392012,
+      "sent": 267,
+      "success": 267,
+      "failure": 0,
+      "byType": {
+        "network": 0,
+        "timeout": 0,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": 16,
+      "p95": 19,
+      "p99": 26,
+      "maxMs": 28
+    }
+  ],
+  "syntheticMemberId": 9,
+  "generator": {
+    "nodeVersion": "v22.23.5",
+    "processCpuPercent": 46.97722717844916,
+    "hostCpuPercent": 15.708918881313483,
+    "freeMemoryBytes": 651169792
+  }
+}

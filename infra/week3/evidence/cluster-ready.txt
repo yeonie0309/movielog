@@ -1,0 +1,14 @@
+Waiting for initial readiness: [('i-07540926b94e534f8', 'unhealthy'), ('i-050b9b30fb5a583ea', 'unhealthy')]
+Both AWS targets are healthy. Measurement may begin.
+[
+  {
+    "instance": "i-07540926b94e534f8",
+    "state": "healthy",
+    "reason": null
+  },
+  {
+    "instance": "i-050b9b30fb5a583ea",
+    "state": "healthy",
+    "reason": null
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-04T14:26:07.083573+00:00",
+  "group": {
+    "AutoScalingGroupName": "movielog-infra3-asg",
+    "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg",
+    "LaunchTemplate": {
+      "LaunchTemplateId": "lt-08f44890ecbac8063",
+      "LaunchTemplateName": "movielog-infra3-lt",
+      "Version": "$Latest"
+    },
+    "MinSize": 2,
+    "MaxSize": 3,
+    "DesiredCapacity": 3,
+    "DefaultCooldown": 300,
+    "AvailabilityZones": [
+      "ap-southeast-2b",
+      "ap-southeast-2a",
+      "ap-southeast-2c"
+    ],
+    "AvailabilityZoneIds": [
+      "apse2-az3",
+      "apse2-az1",
+      "apse2-az2"
+    ],
+    "LoadBalancerNames": [],
+    "TargetGroupARNs": [
+      "arn:aws:elasticloadbalancing:ap-southeast-2:189923011699:targetgroup/movielog-infra3-tg/53b2cff5a57f62e7"
+    ],
+    "HealthCheckType": "ELB",
+    "HealthCheckGracePeriod": 180,
+    "Instances": [
+      {
+        "InstanceId": "i-050b9b30fb5a583ea",
+        "InstanceType": "t4g.micro",
+        "AvailabilityZone": "ap-southeast-2b",
+        "AvailabilityZoneId": "apse2-az3",
+        "LifecycleState": "InService",
+        "HealthStatus": "Healthy",
+        "LaunchTemplate": {
+          "LaunchTemplateId": "lt-08f44890ecbac8063",
+          "LaunchTemplateName": "movielog-infra3-lt",
+          "Version": "1"
+        },
+        "ProtectedFromScaleIn": false
+      },
+      {
+        "InstanceId": "i-0e4b8aeaa64a560e0",
+        "InstanceType": "t4g.micro",
+        "AvailabilityZone": "ap-southeast-2a",
+        "AvailabilityZoneId": "apse2-az1",
+        "LifecycleState": "InService",
+        "HealthStatus": "Healthy",
+        "LaunchTemplate": {
+          "LaunchTemplateId": "lt-08f44890ecbac8063",
+          "LaunchTemplateName": "movielog-infra3-lt",
+          "Version": "1"
+        },
+        "ProtectedFromScaleIn": false
+      },
+      {
+        "InstanceId": "i-0ffa7d2e9e9ba8536",
+        "InstanceType": "t4g.micro",
+        "AvailabilityZone": "ap-southeast-2c",
+        "AvailabilityZoneId": "apse2-az2",
+        "LifecycleState": "InService",
+        "HealthStatus": "Healthy",
+        "LaunchTemplate": {
+          "LaunchTemplateId": "lt-08f44890ecbac8063",
+          "LaunchTemplateName": "movielog-infra3-lt",
+          "Version": "1"
+        },
+        "ProtectedFromScaleIn": false
+      }
+    ],
+    "CreatedTime": "2026-12-04T13:35:56.943000+00:00",
+    "SuspendedProcesses": [],
+    "VPCZoneIdentifier": "subnet-057304c6c667226ef,subnet-0c4e167eeeb86c993,subnet-038efe7e9be10e93f",
+    "EnabledMetrics": [],
+    "Tags": [
+      {
+        "ResourceId": "movielog-infra3-asg",
+        "ResourceType": "auto-scaling-group",
+        "Key": "Project",
+        "Value": "movielog-infra3",
+        "PropagateAtLaunch": true
+      },
+      {
+        "ResourceId": "movielog-infra3-asg",
+        "ResourceType": "auto-scaling-group",
+        "Key": "Purpose",
+        "Value": "UMC-Infra-week3-disposable",
+        "PropagateAtLaunch": true
+      }
+    ],
+    "TerminationPolicies": [
+      "Default"
+    ],
+    "NewInstancesProtectedFromScaleIn": false,
+    "ServiceLinkedRoleARN": "arn:aws:iam::189923011699:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling",
+    "DefaultInstanceWarmup": 120,
+    "TrafficSources": [
+      {
+        "Identifier": "arn:aws:elasticloadbalancing:ap-southeast-2:189923011699:targetgroup/movielog-infra3-tg/53b2cff5a57f62e7",
+        "Type": "elbv2"
+      }
+    ],
+    "AvailabilityZoneDistribution": {
+      "CapacityDistributionStrategy": "balanced-best-effort"
+    },
+    "CapacityReservationSpecification": {
+      "CapacityReservationPreference": "default"
+    },
+    "InstanceLifecyclePolicy": {
+      "RetentionTriggers": {
+        "TerminateHookAbandon": "terminate"
+      }
+    }
+  },
+  "targets": [
+    {
+      "Target": {
+        "Id": "i-0ffa7d2e9e9ba8536",
+        "Port": 3000
+      },
+      "HealthCheckPort": "3000",
+      "TargetHealth": {
+        "State": "healthy"
+      },
+      "AdministrativeOverride": {
+        "State": "no_override",
+        "Reason": "AdministrativeOverride.NoOverride",
+        "Description": "No override is currently active on target"
+      }
+    },
+    {
+      "Target": {
+        "Id": "i-050b9b30fb5a583ea",
+        "Port": 3000
+      },
+      "HealthCheckPort": "3000",
+      "TargetHealth": {
+        "State": "healthy"
+      },
+      "AdministrativeOverride": {
+        "State": "no_override",
+        "Reason": "AdministrativeOverride.NoOverride",
+        "Description": "No override is currently active on target"
+      }
+    },
+    {
+      "Target": {
+        "Id": "i-0e4b8aeaa64a560e0",
+        "Port": 3000
+      },
+      "HealthCheckPort": "3000",
+      "TargetHealth": {
+        "State": "healthy"
+      },
+      "AdministrativeOverride": {
+        "State": "no_override",
+        "Reason": "AdministrativeOverride.NoOverride",
+        "Description": "No override is currently active on target"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "ActivityId": "dd368905-b534-e22a-255a-dda6bf072bc8",
+      "AutoScalingGroupName": "movielog-infra3-asg",
+      "Description": "Launching a new EC2 instance: i-0ffa7d2e9e9ba8536",
+      "Cause": "At 2026-12-04T14:20:02Z a monitor alarm TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3 in state ALARM triggered policy movielog-infra3-memory changing the desired capacity from 2 to 3.  At 2026-12-04T14:20:10Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+      "StartTime": "2026-12-04T14:20:11.960000+00:00",
+      "EndTime": "2026-12-04T14:22:16+00:00",
+      "StatusCode": "Successful",
+      "Progress": 100,
+      "Details": "{\"Availability Zone ID\":\"apse2-az2\",\"Subnet ID\":\"subnet-057304c6c667226ef\",\"Availability Zone\":\"ap-southeast-2c\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:ap-southeast-2:189923011699:alarm:TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3\",\"Trigger\":{\"MetricName\":\"mem_used_percent\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"AVERAGE\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":null,\"Namespace\":\"CWAgent\",\"Threshold\":70},\"AlarmName\":\"TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:ap-southeast-2:189923011699:scalingPolicy:2c4d3623-f549-44a2-9441-b5685b241f64:autoScalingGroupName/movielog-infra3-asg:policyName/movielog-infra3-memory.\",\"AWSAccountId\":\"189923011699\",\"OldStateValue\":\"OK\",\"Region\":\"Asia Pacific (Sydney)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1796393743734,\"StateChangeTime\":1796394001966}]}",
+      "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg"
+    },
+    {
+      "ActivityId": "ab11d3c3-8ec9-43b0-9379-a8ad508b0437",
+      "AutoScalingGroupName": "movielog-infra3-asg",
+      "Description": "Terminating EC2 instance: i-07540926b94e534f8",
+      "Cause": "At 2026-12-04T14:14:03Z a user request update of AutoScalingGroup constraints to min: 2, max: 3, desired: 2 changing the desired capacity from 3 to 2.  At 2026-12-04T14:14:07Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 3 to 2.  At 2026-12-04T14:14:07Z instance i-07540926b94e534f8 was selected for termination.",
+      "StartTime": "2026-12-04T14:14:07.472000+00:00",
+      "EndTime": "2026-12-04T14:15:19+00:00",
+      "StatusCode": "Successful",
+      "Progress": 100,
+      "Details": "{\"Availability Zone ID\":\"apse2-az2\",\"Subnet ID\":\"subnet-057304c6c667226ef\",\"Availability Zone\":\"ap-southeast-2c\"}",
+      "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg"
+    },
+    {
+      "ActivityId": "de668905-84cf-80a0-787c-79f58c28d38b",
+      "AutoScalingGroupName": "movielog-infra3-asg",
+      "Description": "Launching a new EC2 instance: i-0e4b8aeaa64a560e0",
+      "Cause": "At 2026-12-04T14:06:52Z a monitor alarm TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f in state ALARM triggered policy movielog-infra3-cpu changing the desired capacity from 2 to 3.  At 2026-12-04T14:06:57Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+      "StartTime": "2026-12-04T14:06:59.040000+00:00",
+      "EndTime": "2026-12-04T14:09:03+00:00",
+      "StatusCode": "Successful",
+      "Progress": 100,
+      "Details": "{\"Availability Zone ID\":\"apse2-az1\",\"Subnet ID\":\"subnet-038efe7e9be10e93f\",\"Availability Zone\":\"ap-southeast-2a\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:ap-southeast-2:189923011699:alarm:TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f\",\"Trigger\":{\"MetricName\":\"CPUUtilization\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"AVERAGE\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":null,\"Namespace\":\"AWS/EC2\",\"Threshold\":60},\"AlarmName\":\"TargetTracking-movielog-infra3-asg-AlarmHigh-291e64b2-20a3-4eb7-af6a-5d9305a6754f\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:ap-southeast-2:189923011699:scalingPolicy:85742cfc-6961-4cd7-8d5f-d2fca390bfad:autoScalingGroupName/movielog-infra3-asg:policyName/movielog-infra3-cpu.\",\"AWSAccountId\":\"189923011699\",\"OldStateValue\":\"OK\",\"Region\":\"Asia Pacific (Sydney)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1796392914890,\"StateChangeTime\":1796393212813}]}",
+      "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg"
+    },
+    {
+      "ActivityId": "93568905-134a-64f6-c3fe-55a46dbbfa7f",
+      "AutoScalingGroupName": "movielog-infra3-asg",
+      "Description": "Launching a new EC2 instance: i-050b9b30fb5a583ea",
+      "Cause": "At 2026-12-04T13:35:56Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-04T13:35:57Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+      "StartTime": "2026-12-04T13:35:59.129000+00:00",
+      "EndTime": "2026-12-04T13:38:03+00:00",
+      "StatusCode": "Successful",
+      "Progress": 100,
+      "Details": "{\"Availability Zone ID\":\"apse2-az3\",\"Subnet ID\":\"subnet-0c4e167eeeb86c993\",\"Availability Zone\":\"ap-southeast-2b\"}",
+      "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg"
+    },
+    {
+      "ActivityId": "03068905-1348-7b45-32c4-18ddb9f3f3f3",
+      "AutoScalingGroupName": "movielog-infra3-asg",
+      "Description": "Launching a new EC2 instance: i-07540926b94e534f8",
+      "Cause": "At 2026-12-04T13:35:56Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-04T13:35:57Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+      "StartTime": "2026-12-04T13:35:59.006000+00:00",
+      "EndTime": "2026-12-04T13:38:03+00:00",
+      "StatusCode": "Successful",
+      "Progress": 100,
+      "Details": "{\"Availability Zone ID\":\"apse2-az2\",\"Subnet ID\":\"subnet-057304c6c667226ef\",\"Availability Zone\":\"ap-southeast-2c\"}",
+      "AutoScalingGroupARN": "arn:aws:autoscaling:ap-southeast-2:189923011699:autoScalingGroup:a5431fe9-5986-4391-9f7a-adb1c0156608:autoScalingGroupName/movielog-infra3-asg"
+    }
+  ],
+  "alarms": [
+    {
+      "AlarmName": "TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3",
+      "AlarmArn": "arn:aws:cloudwatch:ap-southeast-2:189923011699:alarm:TargetTracking-movielog-infra3-asg-AlarmHigh-49cc5fd9-fd8f-48da-9034-646b4b41b4b3",
+      "AlarmDescription": "DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:ap-southeast-2:189923011699:scalingPolicy:2c4d3623-f549-44a2-9441-b5685b241f64:autoScalingGroupName/movielog-infra3-asg:policyName/movielog-infra3-memory.",
+      "AlarmConfigurationUpdatedTimestamp": "2026-12-04T23:15:43.734000+09:00",
+      "ActionsEnabled": true,
+      "OKActions": [],
+      "AlarmActions": [
+        "arn:aws:autoscaling:ap-southeast-2:189923011699:scalingPolicy:2c4d3623-f549-44a2-9441-b5685b241f64:autoScalingGroupName/movielog-infra3-asg:policyName/movielog-infra3-memory"
+      ],
+      "InsufficientDataActions": [],
+      "StateValue": "OK",
+      "StateReason": "Threshold Crossed: 2 datapoints [39.093445508005324 (04/12/26 14:23:00), 59.458156271909125 (04/12/26 14:21:00)] were not greater than the threshold (70.0).",
+      "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-04T14:24:01.961+0000\",\"startDate\":\"2026-12-04T14:21:00.000+0000\",\"statistic\":\"Average\",\"period\":60,\"recentDatapoints\":[59.458156271909125,71.71717388504958,39.093445508005324],\"threshold\":70.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-04T14:23:00.000+0000\",\"sampleCount\":1.0,\"value\":39.093445508005324}]}",
+      "StateUpdatedTimestamp": "2026-12-04T23:24:01.963000+09:00",
+      "MetricName": "mem_used_percent",
+      "Namespace": "CWAgent",
+      "Statistic": "Average",
+      "Dimensions": [
+        {
+          "Name": "AutoScalingGroupName",
+          "Value": "movielog-infra3-asg"
+        }
+      ],
+      "Period": 60,
+      "EvaluationPeriods": 3,
+      "Threshold": 70.0,
+      "ComparisonOperator": "GreaterThanThreshold",
+      "StateTransitionedTimestamp": "2026-12-04T23:24:01.963000+09:00"
+    }
+  ]
+}

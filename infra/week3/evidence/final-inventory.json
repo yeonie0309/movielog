@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-04T14:30:10.698001+00:00",
+  "remaining": {
+    "ec2": [],
+    "ebs": [],
+    "rds": [],
+    "alb": [],
+    "asg": [],
+    "launchTemplates": [],
+    "securityGroups": [],
+    "ssmParameters": [],
+    "targetGroups": [],
+    "ecrRepositories": [],
+    "roles": [],
+    "instanceProfiles": [],
+    "alarms": [],
+    "rdsSnapshots": []
+  },
+  "allOwnedExecutionResourcesRemoved": true,
+  "freePlanMaintained": true,
+  "pastCloudWatchMetricsFollowAwsRetention": true,
+  "defaultVpcAndSubnetsNotDeleted": true
+}

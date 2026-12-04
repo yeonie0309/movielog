@@ -1,0 +1,103 @@
+The push refers to repository [189923011699.dkr.ecr.ap-southeast-2.amazonaws.com/movielog-infra3-app]
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+432b63bc3e36: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Waiting
+7f1aa0b5c351: Waiting
+55b8fb901c20: Waiting
+268cef2771f8: Waiting
+365fe30b03c5: Waiting
+f4d5dd9ca948: Layer already exists
+7f1aa0b5c351: Layer already exists
+55b8fb901c20: Layer already exists
+268cef2771f8: Layer already exists
+432b63bc3e36: Layer already exists
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+1baf2efae7bc: Layer already exists
+5300291a66c2: Waiting
+0166239b3e65: Waiting
+083a59c6dc6e: Waiting
+365fe30b03c5: Waiting
+083a59c6dc6e: Layer already exists
+365fe30b03c5: Waiting
+5300291a66c2: Waiting
+0166239b3e65: Layer already exists
+365fe30b03c5: Pushed
+5300291a66c2: Pushed
+infra3-baseline: digest: sha256:75947a04cd966f912da99918c331c2e8c1c749655eb1095d5f310d16d93132db size: 856
+Versioned image pushed; no env files were included.
